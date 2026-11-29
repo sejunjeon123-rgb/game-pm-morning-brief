@@ -17196,7 +17196,7 @@
       "title": "오딘이 얼마나 대단한 게임이길래",
       "content_hash": "03f306d8fe3886318c053cb091e98b6fed1c9fe83b44421d398919db51c62453",
       "first_seen_at": "2026-11-24T15:56:46.501271+09:00",
-      "last_seen_at": "2026-11-28T13:43:06.172603+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
       "published_at": "2026-11-23T21:34:07+09:00"
     },
     "https://gall.dcinside.com/board/view/?id=lineagem&no=404626": {
@@ -17367,7 +17367,7 @@
       "title": "모바일 게임 하면서",
       "content_hash": "94ab08719fbc7305f62660127dbe69ea27e235478d98cd36ba9f55c7c7dd5f3c",
       "first_seen_at": "2026-11-25T14:24:29.373079+09:00",
-      "last_seen_at": "2026-11-25T14:24:29.373079+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
       "published_at": "2026-11-25T10:21:15+09:00"
     },
     "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317397": {
@@ -17394,7 +17394,7 @@
       "title": "오딘 큐 내년 1월 26일 출시라는데?",
       "content_hash": "58619291a24a732abf4de308a519849ce8757d03fe4f36a79c583a0a4e3b3eab",
       "first_seen_at": "2026-11-25T14:24:29.373079+09:00",
-      "last_seen_at": "2026-11-28T13:43:06.172603+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
       "published_at": "2026-11-24T22:57:31+09:00"
     },
     "https://gall.dcinside.com/board/view/?id=lineagem&no=404654": {
@@ -17781,7 +17781,7 @@
       "title": "어제 쿠폰 쌀먹 제대로 함ㅋㅋ",
       "content_hash": "65cd658487892709e10c1b80259b81d951512a4df8f69c877b9b1cac3ff762a8",
       "first_seen_at": "2026-11-27T13:58:25.319473+09:00",
-      "last_seen_at": "2026-11-28T13:43:06.172603+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
       "published_at": "2026-11-26T15:35:21+09:00"
     },
     "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1422397": {
@@ -17925,7 +17925,7 @@
       "title": "나 파딱좀",
       "content_hash": "748e9e3b9b53fc6a53165c26801831ab10930aa408d59bb403eef52027c406b1",
       "first_seen_at": "2026-11-28T13:43:06.172603+09:00",
-      "last_seen_at": "2026-11-28T13:43:06.172603+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
       "published_at": "2026-11-27T03:01:29+09:00"
     },
     "https://gall.dcinside.com/board/view/?id=blackdesertmobile&no=334429": {
@@ -17934,7 +17934,7 @@
       "title": "복귀유저 질문",
       "content_hash": "d337172e648a07731e40d830c646252147eb90337cd856302714a64f40f5f84a",
       "first_seen_at": "2026-11-28T13:43:06.172603+09:00",
-      "last_seen_at": "2026-11-28T13:43:06.172603+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
       "published_at": "2026-11-24T20:34:29+09:00"
     },
     "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317421": {
@@ -18089,6 +18089,204 @@
       "first_seen_at": "2026-11-28T13:43:06.172603+09:00",
       "last_seen_at": "2026-11-28T13:43:06.172603+09:00",
       "published_at": "2026-11-23T20:44:27+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=mabinogimobile&no=2180336": {
+      "game_id": "mabinogi-mobile",
+      "source_id": "mabinogi-mobile-dcinside",
+      "title": "치킹먹어도될까영",
+      "content_hash": "94b30024de116adeac28e0d8d34d2f0b6df2582f316dd87291c27c2d546e6f50",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T12:16:19+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=mabinogimobile&no=2180309": {
+      "game_id": "mabinogi-mobile",
+      "source_id": "mabinogi-mobile-dcinside",
+      "title": "댕겅 애미 펑 터졌나",
+      "content_hash": "a8aba85c9e31f9447236e6412ccb5720985a096e8661ed40e88dd7c5ff88a71e",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-28T15:44:37+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=blackdesertmobile&no=334438": {
+      "game_id": "black-desert-mobile",
+      "source_id": "black-desert-mobile-dcinside",
+      "title": "개뿌리는데 막차 타고 먹고가숑~~~~~~~~~~~~",
+      "content_hash": "3a19baaa4109feacd2e09b23e6cd5a2ac6b53ab701dfd1a2a4f2e762965ece97",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-28T23:49:43+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317428": {
+      "game_id": "odin-valhalla-rising",
+      "source_id": "odin-valhalla-rising-dcinside",
+      "title": "니플하임 검불 컬렉 개쓰레기같은점",
+      "content_hash": "f4d8ac7a6202ecaad4a0c61751726ea1ed6f030c0fea39d8a9a5954ce9bc81a8",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-28T20:51:04+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317427": {
+      "game_id": "odin-valhalla-rising",
+      "source_id": "odin-valhalla-rising-dcinside",
+      "title": "오딘 밸런스는 더하지않냐?",
+      "content_hash": "79b67fe7ea912c9416e681c69585d7aa5318b1495615db15fc832d838e74cf91",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-28T20:37:54+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317390": {
+      "game_id": "odin-valhalla-rising",
+      "source_id": "odin-valhalla-rising-dcinside",
+      "title": "] 이거 나오면 월 100씩 할부 할 자신 있다",
+      "content_hash": "113979080f5403e3398177def85f29bcf2edb9d8d1b0b25ccd4cbf9781cf9564",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-24T18:23:50+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=lineagem&no=404814": {
+      "game_id": "lineage-m",
+      "source_id": "lineage-m-dcinside",
+      "title": "마검사 지금도 많은데 리부트 하면 격수 죄다 마검사 할걸",
+      "content_hash": "95a15e6c2ff04f09e1f16b5dce2aaba45437bdf44b92da9d160f9075dfb3e896",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T12:39:39+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=lineagem&no=404810": {
+      "game_id": "lineage-m",
+      "source_id": "lineage-m-dcinside",
+      "title": "린엠8년차(조빱임) 즐거운 린M",
+      "content_hash": "51a8aed1dbeae3709c443166d2b40f28db28fc20ca6465d317e77643bc66ebe0",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T05:45:12+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1424098": {
+      "game_id": "seven-knights-rebirth",
+      "source_id": "seven-knights-rebirth-dcinside",
+      "title": "이브 패시브 권능있는데 부권 반지주면 권능 효과없지?",
+      "content_hash": "ebe818d5499d9b9cc18c2a0204a3bf4af080939e6298bbf8ebe96d00a8839e0a",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T12:41:46+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1424054": {
+      "game_id": "seven-knights-rebirth",
+      "source_id": "seven-knights-rebirth-dcinside",
+      "title": "쥬다스 각성 파이 파괴신 고정 빌드 (2150만)",
+      "content_hash": "5629c0aa5ea3345b34fb57e2044f1617afbeda8fb4550ac22a69a31b2c29c58f",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T11:29:59+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1424030": {
+      "game_id": "seven-knights-rebirth",
+      "source_id": "seven-knights-rebirth-dcinside",
+      "title": "세붕아 웃어.",
+      "content_hash": "bef7c9f3521b31b45a20c32bb626939510928035aa0e46e1a805cd1ab5c575aa",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T10:51:53+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2768777": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "딜 쥑이네",
+      "content_hash": "f5508539846e9cc484a71a4c466b99e255972bf20fff14a9c95c0ac3ba21b9e9",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T12:38:25+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2768776": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "SD고죠 프로필[파이락시스님]",
+      "content_hash": "157d8318e7e5d9b197f4166286e50251c3ccf09961baf1e3f40a4e3138034117",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T12:32:15+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2768750": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "어제는 안춥더니",
+      "content_hash": "6c4a0b8b2aa66461b55714bff486b5dd2d93f31a5f114138467c187a0cfcd8dc",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T11:33:53+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2768719": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "선택소환에 이바나 풀림!! (향로 가루교환가능)",
+      "content_hash": "33db5cfe0f1292116595015ccb513f9a92cfc77a59e6ed32532452b9206c00e0",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T10:26:05+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6584747": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "그래서 어브노멀 장비 재조합 돌려서",
+      "content_hash": "aa1bc4e51e6d2335569ec0ef53cbce567ce39fc1c2b2b124d95ea4ef279cb377",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T12:42:00+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6584746": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "점심은 라뫵..",
+      "content_hash": "ce62ada6e0a09e3cddbfc07b533e1890ee78ae3393a2eb9a571e0653a3dd3e2c",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T12:41:35+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6584716": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "탈것",
+      "content_hash": "ce5d1da691aa8e2c556e8a6f66408ca72b1671439e8cd9a4b2ebb11b6361eb80",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T12:30:46+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6584671": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "모리",
+      "content_hash": "b58ae735d653be3637dd284325462a4c364a29434f775ce2d24732033c54106c",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T12:09:57+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3973630": {
+      "game_id": "trickcal-revive",
+      "source_id": "trickcal-revive-dcinside",
+      "title": "밥먹을시간",
+      "content_hash": "e60951547968ea3b80febd1c8a6efcf088bb353fd806e8669215c75795868ea6",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T12:41:58+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3973561": {
+      "game_id": "trickcal-revive",
+      "source_id": "trickcal-revive-dcinside",
+      "title": "\"역시 남자는 30대부터란게 맞네요...\"",
+      "content_hash": "d5014af9b5e14244be233842c1456e09985b3963a91885f2a7ba7bc1b8e34332",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T12:04:57+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3972857": {
+      "game_id": "trickcal-revive",
+      "source_id": "trickcal-revive-dcinside",
+      "title": "2026년 12월 갤주 투표 개시",
+      "content_hash": "b12e2bb5d02bf1d1490f1e297fb637af38048defa2bb61b9981d30017080872e",
+      "first_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "last_seen_at": "2026-11-29T12:42:09.141818+09:00",
+      "published_at": "2026-11-29T00:00:12+09:00"
     }
   }
 }

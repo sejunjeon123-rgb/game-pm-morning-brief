@@ -1,32 +1,134 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "version": "compact-v1-relevance-v2",
   "games": {
-    "seven-knights-rebirth": [
+    "black-desert-mobile": [],
+    "odin-valhalla-rising": [
       {
-        "title": "1.5주년 리버스데이·바엘 픽업 안내(공식)",
-        "category": "EVENT",
-        "bm_types": [],
-        "facts": [
+        "title": "니플하임 검불 컬렉션 관련 유저 불만",
+        "category": "BM",
+        "bm_types": [
+          "GACHA"
+        ],
+        "facts": [],
+        "claims": [
           {
-            "text": "공식 유튜브 쇼츠에서 세븐나이츠 리버스 1.5주년 리버스데이 대축제와 구세나 '파이' 각성, 심연의 사도 '바엘' 픽업을 안내했다.",
+            "text": "니플하임 검불 컬렉션 보상(감불·푸서 7강 등)이 비싼데 명중 등 주요 효율이 아니라서 가치가 낮다는 불만 제기",
             "evidence_ids": [
-              "f937832066e6c9643e6f3ad0e694a29e7334507d45818a98caacbc474fb09b82"
+              "46273d4b6cd31478a82eacd85438425b7220c1d45aefc8090891f05ddef5c9cc"
             ]
           },
           {
-            "text": "영상 설명에 게임 다운로드 링크와 네이버 라운지 커뮤니티 연결을 포함했다.",
+            "text": "컬렉션 달성을 위해 열쇠 구입을 사실상 강요당하는 수준이라는 주장",
             "evidence_ids": [
-              "f937832066e6c9643e6f3ad0e694a29e7334507d45818a98caacbc474fb09b82"
+              "46273d4b6cd31478a82eacd85438425b7220c1d45aefc8090891f05ddef5c9cc"
+            ]
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "유저는 컬렉션 보상과 비용 대비 효용(실제 전투 효율성)에 불만을 표하며, 수집을 위한 추가 비용이 과도하다고 인식하는 것으로 보인다",
+            "evidence_ids": [
+              "46273d4b6cd31478a82eacd85438425b7220c1d45aefc8090891f05ddef5c9cc"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "unknowns": [
+          "컬렉션 열쇠의 유료/무료 구성 및 공식 보상 설명과의 정확한 차이",
+          "공식이 해당 컬렉션 보상 구성이나 획득 난이도에 대해 이미 안내했는지 여부"
+        ],
+        "evidence": [
+          {
+            "evidence_id": "46273d4b6cd31478a82eacd85438425b7220c1d45aefc8090891f05ddef5c9cc",
+            "classification": "PLAYER_CLAIM",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317428",
+            "published_at": "2026-11-28T20:51:04+09:00",
+            "collected_at": "2026-11-29T12:42:09.141818+09:00",
+            "content_hash": "f4d8ac7a6202ecaad4a0c61751726ea1ed6f030c0fea39d8a9a5954ce9bc81a8",
+            "source_type": "PUBLIC_COMMUNITY"
+          }
+        ]
+      },
+      {
+        "title": "오딘 캐릭터 밸런스에 대한 과도성 제기",
+        "category": "CHARACTER",
+        "bm_types": [],
+        "facts": [],
+        "claims": [
+          {
+            "text": "오딘(캐릭터)이 광역·탈진·은신에 높은 유지력과 강한 패시브를 가져 과도하게 강하다는 주장",
+            "evidence_ids": [
+              "a4c09568e5f66320cd4c4ecee775db46d3aa4e860893898f2b8f8be439d47ee4"
+            ]
+          },
+          {
+            "text": "특정 스킬(새크리파이스)·무적 효과가 있어 밸런스 문제를 야기한다는 불만",
+            "evidence_ids": [
+              "a4c09568e5f66320cd4c4ecee775db46d3aa4e860893898f2b8f8be439d47ee4"
+            ]
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "유저는 오딘의 스킬 조합과 생존성이 게임 내 다른 캐릭터 대비 지나치게 강하다고 인식하고 있어 밸런스 조정 요구가 존재한다",
+            "evidence_ids": [
+              "a4c09568e5f66320cd4c4ecee775db46d3aa4e860893898f2b8f8be439d47ee4"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "unknowns": [
+          "공식 밸런스 자료나 패치 노트에서 오딘 관련 조정·설명 여부",
+          "해당 캐릭터의 실전 성능이 통계적으로 다른 캐릭터 대비 유의미하게 높은지 여부"
+        ],
+        "evidence": [
+          {
+            "evidence_id": "a4c09568e5f66320cd4c4ecee775db46d3aa4e860893898f2b8f8be439d47ee4",
+            "classification": "PLAYER_CLAIM",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317427",
+            "published_at": "2026-11-28T20:37:54+09:00",
+            "collected_at": "2026-11-29T12:42:09.141818+09:00",
+            "content_hash": "79b67fe7ea912c9416e681c69585d7aa5318b1495615db15fc832d838e74cf91",
+            "source_type": "PUBLIC_COMMUNITY"
+          }
+        ]
+      }
+    ],
+    "lineage-m": [],
+    "epic-seven": [
+      {
+        "title": "공식 YouTube에 그랜드파이널·12월 업데이트·세계관 영상 동시 공개",
+        "category": "MARKETING",
+        "bm_types": [],
+        "facts": [
+          {
+            "text": "공식 YouTube에 'E7WC 2026 그랜드 파이널' 영상이 게시되었다.",
+            "evidence_ids": [
+              "684f3faffcf4101c6510d14f7b184ed0f5d5046efd7eda88a04eb46af6ff51d3"
+            ]
+          },
+          {
+            "text": "공식 YouTube에 '아르티나 키우기! 에픽세븐 12월 업데이트 영상'이 게시되었다.",
+            "evidence_ids": [
+              "b2ec69525998077dea1a964cc1be3e2db1e55384b5469c18cf6fddf4678186fb"
+            ]
+          },
+          {
+            "text": "공식 YouTube에 '에픽세븐 초 압축 세계관 1화 - 집행관이란?' 영상이 게시되었다.",
+            "evidence_ids": [
+              "93d2ff8af3599c679f9c091d14cc915e610c4321bf2bedc791492a39267187b8"
             ]
           }
         ],
         "claims": [],
         "interpretation": [
           {
-            "text": "공식 유튜브를 통해 이벤트·픽업 홍보를 진행해 외부 채널로 트래픽 유도 활동을 하고 있다.",
+            "text": "여러 공식 영상이 같은 일자에 게시되어 대외 홍보·콘텐츠 안내(대회, 업데이트, 세계관 소개)를 병행한 것으로 보인다.",
             "evidence_ids": [
-              "f937832066e6c9643e6f3ad0e694a29e7334507d45818a98caacbc474fb09b82"
+              "684f3faffcf4101c6510d14f7b184ed0f5d5046efd7eda88a04eb46af6ff51d3",
+              "b2ec69525998077dea1a964cc1be3e2db1e55384b5469c18cf6fddf4678186fb",
+              "93d2ff8af3599c679f9c091d14cc915e610c4321bf2bedc791492a39267187b8"
             ]
           }
         ],
@@ -34,229 +136,116 @@
         "unknowns": [],
         "evidence": [
           {
-            "evidence_id": "f937832066e6c9643e6f3ad0e694a29e7334507d45818a98caacbc474fb09b82",
+            "evidence_id": "684f3faffcf4101c6510d14f7b184ed0f5d5046efd7eda88a04eb46af6ff51d3",
             "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/shorts/WDCqR-5GcNE",
-            "published_at": "2026-11-27T16:00:37+09:00",
-            "collected_at": "2026-11-28T13:42:44.992632+09:00",
-            "content_hash": "95f0820712a4fc3a31adc785b2630215b7f494f452fa97b8c61acd7929357743",
+            "url": "https://www.youtube.com/watch?v=lwW_Cohj54Y",
+            "published_at": "2026-11-28T16:19:33+09:00",
+            "collected_at": "2026-11-29T12:41:46.422875+09:00",
+            "content_hash": "5c271c4db7b1be7f381d8a2f8cc27fbcdca70b4c96779292c3777aa892800c4d",
+            "source_type": "OFFICIAL_YOUTUBE"
+          },
+          {
+            "evidence_id": "93d2ff8af3599c679f9c091d14cc915e610c4321bf2bedc791492a39267187b8",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://www.youtube.com/watch?v=LSteh3_h8dI",
+            "published_at": "2026-11-28T13:25:46+09:00",
+            "collected_at": "2026-11-29T12:41:46.422875+09:00",
+            "content_hash": "52e93a45bb2a9191508619eadae145a1042b9e91e47922c8b2a3f366d2c1a44e",
+            "source_type": "OFFICIAL_YOUTUBE"
+          },
+          {
+            "evidence_id": "b2ec69525998077dea1a964cc1be3e2db1e55384b5469c18cf6fddf4678186fb",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://www.youtube.com/watch?v=AMI5hPMt5tw",
+            "published_at": "2026-11-28T16:15:04+09:00",
+            "collected_at": "2026-11-29T12:41:46.422875+09:00",
+            "content_hash": "31f232c8073061f422c7a16a2ceccbbc543f017eeb7ffb04372898dde14fba71",
             "source_type": "OFFICIAL_YOUTUBE"
           }
         ]
       },
       {
-        "title": "유저 요청: 열쇠 30000개 패키지 제안",
-        "category": "BM",
-        "bm_types": [
-          "CURRENCY"
-        ],
+        "title": "선택소환·가루상점 관련 유저 주장(이바나 픽업·향로 구매 동작)",
+        "category": "CHARACTER",
+        "bm_types": [],
         "facts": [],
         "claims": [
           {
-            "text": "커뮤니티 게시글에서 일부 유저가 열쇠 30000개 묶음 패키지 제공을 요구했다.",
+            "text": "선택소환에서 이바나 지정 후 가루상점에 240개로 향로가 등록되며 7일마다 동일 픽업으로 재수급된다는 주장이 제기되었다.",
             "evidence_ids": [
-              "de76eb38ac7c9c62de98e50e02995133b9b07d5fbac5bc04907ec3a9eadd430d"
+              "d8bfe95560c3cdeb5eeed24fa145ff58a1b29e8056788b237b68c0fb556e1b2d"
+            ]
+          },
+          {
+            "text": "유저는 픽업 변경 직후에는 가루상점 리필이 안 되다가 1~2일 후에 다시 아티가 들어온다고 관찰을 보고했다.",
+            "evidence_ids": [
+              "d8bfe95560c3cdeb5eeed24fa145ff58a1b29e8056788b237b68c0fb556e1b2d"
             ]
           }
         ],
         "interpretation": [
           {
-            "text": "해당 게시글은 특정 패키지(열쇠 대량 묶음)에 대한 구매·구성 요구를 표명한 사례로 판단된다.",
+            "text": "해당 게시글은 플레이어 관찰·경험을 바탕으로 한 주장으로, 공식 확인 없이 게임 내 상점 동작 주기나 예외 동작을 설명하고 있다.",
             "evidence_ids": [
-              "de76eb38ac7c9c62de98e50e02995133b9b07d5fbac5bc04907ec3a9eadd430d"
+              "d8bfe95560c3cdeb5eeed24fa145ff58a1b29e8056788b237b68c0fb556e1b2d"
             ]
           }
         ],
         "conflicts": [],
         "unknowns": [
-          "공식적으로 해당 패키지 출시 여부나 운영 방침에 대한 발표는 확인되지 않는다."
+          "해당 관찰이 전체 서버·계정에 공통 적용되는지 여부는 공개 공식 근거가 없어 확인되지 않았다.",
+          "가루상점 리필 지연의 기술적 원인(의도된 설계 여부 또는 서버·캐시 반영 지연 등)은 공개 근거가 없다."
         ],
         "evidence": [
           {
-            "evidence_id": "de76eb38ac7c9c62de98e50e02995133b9b07d5fbac5bc04907ec3a9eadd430d",
+            "evidence_id": "d8bfe95560c3cdeb5eeed24fa145ff58a1b29e8056788b237b68c0fb556e1b2d",
             "classification": "PLAYER_CLAIM",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1423309",
-            "published_at": "2026-11-28T13:42:31+09:00",
-            "collected_at": "2026-11-28T13:43:06.172603+09:00",
-            "content_hash": "cd1f3f34f1cdad355c8a0d23372eeb3393b0818df8b8390172153c662f112a8a",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2768719",
+            "published_at": "2026-11-29T10:26:05+09:00",
+            "collected_at": "2026-11-29T12:42:09.141818+09:00",
+            "content_hash": "33db5cfe0f1292116595015ccb513f9a92cfc77a59e6ed32532452b9206c00e0",
             "source_type": "PUBLIC_COMMUNITY"
-          }
-        ]
-      }
-    ],
-    "epic-seven": [
-      {
-        "title": "11/27 불량이용자 37,419건 영구 제재 안내",
-        "category": "NOTICE",
-        "bm_types": [],
-        "facts": [
-          {
-            "text": "운영 측은 불법 프로그램 사용 및 버그 악용 등으로 판정된 계정 37,419개에 대해 영구 제한 조치를 실시했다고 공지했다.",
-            "evidence_ids": [
-              "d7b782d3df5ec979467156ad801a895a0eea68d864716c6ada083faa665918cb"
-            ]
-          },
-          {
-            "text": "공식 공지에 따르면 게임 재화는 서버에 저장된 데이터이며 외부 조작은 표시만 변경될 뿐 실제 사용은 불가능하다고 명시되었다.",
-            "evidence_ids": [
-              "d7b782d3df5ec979467156ad801a895a0eea68d864716c6ada083faa665918cb"
-            ]
-          }
-        ],
-        "claims": [],
-        "interpretation": [
-          {
-            "text": "운영은 대규모 계정 제재를 진행해 부정행위 모니터링과 제재 집행을 계속하고 있음을 공식적으로 알렸다.",
-            "evidence_ids": [
-              "d7b782d3df5ec979467156ad801a895a0eea68d864716c6ada083faa665918cb"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [
-          "제재 명단의 공개 형식 및 이용자 이의신청 절차에 대한 상세 내용(공지에 첨부파일은 있으나 본문에 절차 설명 미기재)"
-        ],
-        "evidence": [
-          {
-            "evidence_id": "d7b782d3df5ec979467156ad801a895a0eea68d864716c6ada083faa665918cb",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://page.onstove.com/epicseven/kr/view/14652783",
-            "published_at": "2026-11-27T18:00:01.696000+09:00",
-            "collected_at": "2026-11-28T13:42:08.667704+09:00",
-            "content_hash": "b2fd77856a7121aeaf1efee2c8f47c95c50d271cdaac77b3919e7dc0198e7ca3",
-            "source_type": "OFFICIAL_COMMUNITY"
-          }
-        ]
-      },
-      {
-        "title": "E7WC2026 그랜드파이널 티저 영상 공개(확률형 아이템 표기)",
-        "category": "MARKETING",
-        "bm_types": [],
-        "facts": [
-          {
-            "text": "공식 유튜브에 E7WC2026 그랜드파이널 티저 영상이 게시되었으며 영상 설명에 '확률형 아이템 포함' 문구가 표시되어 있다.",
-            "evidence_ids": [
-              "feb5d13c9ca25a7db3b8b1ccba1f4b8d66158400db132aa37991e3db522d7706"
-            ]
-          },
-          {
-            "text": "티저 영상 설명에는 브랜드 사이트 및 공식 커뮤니티·SNS(브랜드 사이트, 공식 커뮤니티, 페이스북, 트위터) 연결 링크가 포함되어 있다.",
-            "evidence_ids": [
-              "feb5d13c9ca25a7db3b8b1ccba1f4b8d66158400db132aa37991e3db522d7706"
-            ]
-          }
-        ],
-        "claims": [],
-        "interpretation": [
-          {
-            "text": "공식 티저는 이벤트 홍보와 더불어 관련 정보 접근을 위해 브랜드 사이트와 공식 채널로 연결을 유도하고 있음을 확인할 수 있다.",
-            "evidence_ids": [
-              "feb5d13c9ca25a7db3b8b1ccba1f4b8d66158400db132aa37991e3db522d7706"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [
-          "티저 영상 본문·자막의 구체적 발언 내용(제공된 근거는 영상 설명 텍스트만 해당됨)"
-        ],
-        "evidence": [
-          {
-            "evidence_id": "feb5d13c9ca25a7db3b8b1ccba1f4b8d66158400db132aa37991e3db522d7706",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/watch?v=NF888rZ3Zy4",
-            "published_at": "2026-11-28T12:00:28+09:00",
-            "collected_at": "2026-11-28T13:42:44.992632+09:00",
-            "content_hash": "c1d485818795cfa3d34f93d61a9723ccf499d0dc123eb03090d2b0b09b440121",
-            "source_type": "OFFICIAL_YOUTUBE"
           }
         ]
       }
     ],
     "nikke": [
       {
-        "title": "기간 한정 Pick Up 모집 안내(브래디·키리)",
-        "category": "BM",
-        "bm_types": [
-          "GACHA"
-        ],
-        "facts": [
-          {
-            "text": "SSR 니케 「브래디 : 산타 슈톨렌」 기간 한정 Pick Up 모집이 12/3 점검 후 ~ 12/24 04:59에 진행된다고 공지했습니다.",
-            "evidence_ids": [
-              "5b1dd937ec10abb6e8b57948ecf69e943d2696fdb354e9d64e361c9dcc12a468"
-            ]
-          },
-          {
-            "text": "SSR 니케 「키리 : 블라인드 루돌프」 기간 한정 Pick Up 모집이 12/10 05:00 ~ 12/31 23:59에 진행된다고 공지했습니다.",
-            "evidence_ids": [
-              "f3f21b2aa909d288e819273fcfc316e2f6e12506eb4a332e2cb12d7c62f520b1"
-            ]
-          },
-          {
-            "text": "두 공지 모두 기간 한정 캐릭터는 해당 Pick Up 기간 종료 후 일반 모집·신규 지휘관 전용 모집·소셜 포인트 등으로 획득할 수 없다고 안내했습니다.",
-            "evidence_ids": [
-              "5b1dd937ec10abb6e8b57948ecf69e943d2696fdb354e9d64e361c9dcc12a468",
-              "f3f21b2aa909d288e819273fcfc316e2f6e12506eb4a332e2cb12d7c62f520b1"
-            ]
-          }
-        ],
-        "claims": [],
-        "interpretation": [
-          {
-            "text": "서로 다른 시기에 시작되는 두 건의 기간 한정 Pick Up 모집으로 연말 기간에 걸친 신규/복각 가챠 일정이 예정되어 있습니다.",
-            "evidence_ids": [
-              "5b1dd937ec10abb6e8b57948ecf69e943d2696fdb354e9d64e361c9dcc12a468",
-              "f3f21b2aa909d288e819273fcfc316e2f6e12506eb4a332e2cb12d7c62f520b1"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [],
-        "evidence": [
-          {
-            "evidence_id": "5b1dd937ec10abb6e8b57948ecf69e943d2696fdb354e9d64e361c9dcc12a468",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://game.naver.com/lounge/nikke/board/detail/8518597",
-            "published_at": "2026-11-28T10:00:33+09:00",
-            "collected_at": "2026-11-28T13:42:08.667704+09:00",
-            "content_hash": "692f60c3ce7a8bf00efcb0fe33adb03deb5ef04141620821f4403aae5d26bfd1",
-            "source_type": "OFFICIAL_COMMUNITY"
-          },
-          {
-            "evidence_id": "f3f21b2aa909d288e819273fcfc316e2f6e12506eb4a332e2cb12d7c62f520b1",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://game.naver.com/lounge/nikke/board/detail/8518799",
-            "published_at": "2026-11-28T11:00:40+09:00",
-            "collected_at": "2026-11-28T13:42:08.667704+09:00",
-            "content_hash": "8f08ed7e2241b362c4cfcefbdd10dddb35c007dd2381d49470a2fb96e891f9d0",
-            "source_type": "OFFICIAL_COMMUNITY"
-          }
-        ]
-      },
-      {
-        "title": "유니온 레이드 오픈 일정 안내",
-        "category": "UPDATE",
+        "title": "브래디: 산타 슈톨렌 프로필 영상 공개",
+        "category": "CHARACTER",
         "bm_types": [],
         "facts": [
           {
-            "text": "유니온 레이드가 12/4 05:00에 오픈되어 시즌은 12/4 05:00 ~ 12/10 04:59로 안내되었습니다.",
+            "text": "공식 유튜브 쇼츠에 NIKKE 캐릭터 '브래디: 산타 슈톨렌' 프로필 영상이 게시되었다.",
             "evidence_ids": [
-              "879be43506298d64142b0064fd7441c33282098522996d5ebf6b4be420fd4a74"
+              "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7"
             ]
           },
           {
-            "text": "유니온 레이드 시즌 동안에는 유니온 탈퇴 및 멤버 추방이 불가하며, 참여 조건은 소속 유니온 레벨 3 이상이라고 안내했습니다.",
+            "text": "영상 설명에 제조 회사는 '테트라 라인', 소속 부대는 '쿠킹오일', 사용 무기는 '[SR] 야미 프레젠트'로 표기되어 있다.",
             "evidence_ids": [
-              "879be43506298d64142b0064fd7441c33282098522996d5ebf6b4be420fd4a74"
+              "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7"
+            ]
+          },
+          {
+            "text": "영상 설명에 '인앱 구매(확률형 아이템 포함)' 문구가 포함되어 있다.",
+            "evidence_ids": [
+              "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7"
             ]
           }
         ],
         "claims": [],
         "interpretation": [
           {
-            "text": "시즌 기간 중 탈퇴·추방 제한과 레벨 조건은 참여 제약 요소로, 유니온 운영 관련 행동이 일시적으로 제한됩니다.",
+            "text": "이번 게시물은 공식 캐릭터 소개용 자료로, 게임 내 캐릭터 정보와 관련된 공식 홍보 콘텐츠로 해석된다.",
             "evidence_ids": [
-              "879be43506298d64142b0064fd7441c33282098522996d5ebf6b4be420fd4a74"
+              "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7"
+            ]
+          },
+          {
+            "text": "영상 설명의 인앱 구매 언급은 해당 캐릭터 관련 아이템·수단이 향후 BM과 연결될 가능성을示唆한다.",
+            "evidence_ids": [
+              "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7"
             ]
           }
         ],
@@ -264,138 +253,54 @@
         "unknowns": [],
         "evidence": [
           {
-            "evidence_id": "879be43506298d64142b0064fd7441c33282098522996d5ebf6b4be420fd4a74",
+            "evidence_id": "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7",
             "classification": "OFFICIAL_FACT",
-            "url": "https://game.naver.com/lounge/nikke/board/detail/8516119",
-            "published_at": "2026-11-27T17:00:40+09:00",
-            "collected_at": "2026-11-28T13:42:08.667704+09:00",
-            "content_hash": "bb749f10aaab1441b56fd24a74b5d6fd3606d9ab4ac4aa68987ef9972fe77292",
-            "source_type": "OFFICIAL_COMMUNITY"
+            "url": "https://www.youtube.com/shorts/Ansipbb7iS8",
+            "published_at": "2026-11-29T11:00:22+09:00",
+            "collected_at": "2026-11-29T12:41:46.422875+09:00",
+            "content_hash": "06131b6d389fd233c145d5d96550a9eb51fed66f268a332359009c47604d5dae",
+            "source_type": "OFFICIAL_YOUTUBE"
           }
         ]
       }
     ],
     "trickcal-revive": [
       {
-        "title": "AGF 2026 참여 — 직원 주도 비공식 부스",
-        "category": "EVENT",
+        "title": "신규 꼬까꼬까옷(영겁을 머금은 수정 꽃) 소개 영상 게시",
+        "category": "MARKETING",
         "bm_types": [],
         "facts": [
           {
-            "text": "직원들이 주도하는 '에피드게임즈의 공식 입장이 아닙니다' 부스가 AGF 2026에 참가한다고 안내되었다.",
+            "text": "공식 유튜브 쇼츠에 '신규 꼬까꼬까옷 소개 - 영겁을 머금은 수정 꽃' 영상이 게시되었다.",
             "evidence_ids": [
-              "567a97e312a56313926a35c19b6096d2865e285a7d94420e249bc87219ae8477"
-            ]
-          },
-          {
-            "text": "해당 부스는 회사 공식 입장이 아닌, 사내 복지 제도 '행복한 서브컬처 생활'을 통해 제작된 직원 굿즈 중심으로 운영된다고 명시되었다.",
-            "evidence_ids": [
-              "567a97e312a56313926a35c19b6096d2865e285a7d94420e249bc87219ae8477"
+              "2f83efd5bd3ec39a8185dbb6c30c75230ce0fe072104c766980dee8ce41b9777"
             ]
           }
         ],
         "claims": [],
         "interpretation": [
           {
-            "text": "공식 게시물 자체에서 '공식 입장이 아님'을 명확히 밝히므로 회사 공식 홍보·판매 행사로 보기 어렵다.",
+            "text": "공식 채널에서 의상(코스메틱) 신작을 짧은 영상으로 홍보한 것으로 보인다.",
             "evidence_ids": [
-              "567a97e312a56313926a35c19b6096d2865e285a7d94420e249bc87219ae8477"
+              "2f83efd5bd3ec39a8185dbb6c30c75230ce0fe072104c766980dee8ce41b9777"
             ]
           }
         ],
         "conflicts": [],
         "unknowns": [
-          "회사 차원의 추가 지원·예산 제공 여부는 공지에 언급되지 않았다."
+          "제목만 공개되어 있어 해당 코스튬의 판매 여부 및 획득 방식이 명시되었는지 불명확하다.",
+          "영상 제목만으로 출시일(게임 내 적용 시점)이나 가격 정보가 확인되지 않는다.",
+          "해당 의상이 어느 캐릭터에 적용되는지 본문·자막을 확인하지 않았으므로 알 수 없다."
         ],
         "evidence": [
           {
-            "evidence_id": "567a97e312a56313926a35c19b6096d2865e285a7d94420e249bc87219ae8477",
+            "evidence_id": "2f83efd5bd3ec39a8185dbb6c30c75230ce0fe072104c766980dee8ce41b9777",
             "classification": "OFFICIAL_FACT",
-            "url": "https://cafe.naver.com/f-e/cafes/30131231/articles/225122?boardtype=L&menuid=66&referrerAllArticles=false",
-            "published_at": "2026-11-27T18:00:06.873000+09:00",
-            "collected_at": "2026-11-28T13:42:08.667704+09:00",
-            "content_hash": "64b4d6daac10493c292af417ee9021100b6034e3f82ddece11ca98d7045ff1b3",
-            "source_type": "OFFICIAL_COMMUNITY"
-          }
-        ]
-      },
-      {
-        "title": "웹툰 '족제비와토끼' 1주 휴재 안내",
-        "category": "NOTICE",
-        "bm_types": [],
-        "facts": [
-          {
-            "text": "작가 개인 사유로 인해 '족제비와토끼' 웹툰이 1주 휴재된다고 공식 커뮤니티에 공지되었다.",
-            "evidence_ids": [
-              "6b03723aa529373d22fa4452d42420a253a54cdb2a19e5219596c5dc95b06364"
-            ]
-          }
-        ],
-        "claims": [],
-        "interpretation": [
-          {
-            "text": "공지문은 제작 일정의 일시적 연기에 대한 안내로, 향후 업로드 재개 시점은 별도 안내를 예고하고 있다.",
-            "evidence_ids": [
-              "6b03723aa529373d22fa4452d42420a253a54cdb2a19e5219596c5dc95b06364"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [
-          "정확한 재개 예정일과 향후 업데이트 일정에 대한 구체적 정보는 공지에 없다."
-        ],
-        "evidence": [
-          {
-            "evidence_id": "6b03723aa529373d22fa4452d42420a253a54cdb2a19e5219596c5dc95b06364",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://cafe.naver.com/f-e/cafes/30131231/articles/225112?boardtype=L&menuid=66&referrerAllArticles=false",
-            "published_at": "2026-11-27T16:13:46.233000+09:00",
-            "collected_at": "2026-11-28T13:42:08.667704+09:00",
-            "content_hash": "56919d625c6f15e6d3607c6db1b2a2f66851999200c9281e6975681bf30a10a9",
-            "source_type": "OFFICIAL_COMMUNITY"
-          }
-        ]
-      },
-      {
-        "title": "비공식 팬게임·그림대회 개최 안내 (팬 주장)",
-        "category": "EVENT",
-        "bm_types": [],
-        "facts": [],
-        "claims": [
-          {
-            "text": "비공식 팬게임 '트릭컬 볼피아 그림왕 대회'가 11월 23일~12월 23일 기간으로 개최되며 상품으로 외부 교환권 등이 제시된다는 게시글이 있다.",
-            "evidence_ids": [
-              "7f488bf313d5299b853f47e6121c265c47a6bf233eba0c911e6497043eb6d25e"
-            ]
-          },
-          {
-            "text": "게시글은 비공식 팬사이트·팬게임 링크와 참가 방법을 안내하고 있다.",
-            "evidence_ids": [
-              "7f488bf313d5299b853f47e6121c265c47a6bf233eba0c911e6497043eb6d25e"
-            ]
-          }
-        ],
-        "interpretation": [
-          {
-            "text": "게시글 내용은 팬 주도의 비공식 이벤트로 보이며, 공식 승인·협력 여부는 게시글에서 확인되지 않는다.",
-            "evidence_ids": [
-              "7f488bf313d5299b853f47e6121c265c47a6bf233eba0c911e6497043eb6d25e"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [
-          "해당 팬행사에 대한 회사의 공식 승인·연계 여부는 공개된 근거에 없다."
-        ],
-        "evidence": [
-          {
-            "evidence_id": "7f488bf313d5299b853f47e6121c265c47a6bf233eba0c911e6497043eb6d25e",
-            "classification": "PLAYER_CLAIM",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3960171",
-            "published_at": "2026-11-23T20:44:27+09:00",
-            "collected_at": "2026-11-28T13:43:06.172603+09:00",
-            "content_hash": "b2dfe7d4076aa69a1d94092ff5110ffb9731dcfb1ad10e5c8b51d1d9882743cb",
-            "source_type": "PUBLIC_COMMUNITY"
+            "url": "https://www.youtube.com/shorts/MWUBFgiwuoY",
+            "published_at": "2026-11-28T14:00:04+09:00",
+            "collected_at": "2026-11-29T12:41:46.422875+09:00",
+            "content_hash": "ede2c91ca8be96bef40b0b2a28550d823f30b5f9ba12a2cc830b73db914cd9b4",
+            "source_type": "OFFICIAL_YOUTUBE"
           }
         ]
       }
