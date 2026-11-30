@@ -1,134 +1,120 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "version": "compact-v1-relevance-v2",
   "games": {
-    "black-desert-mobile": [],
-    "odin-valhalla-rising": [
+    "black-desert-mobile": [
       {
-        "title": "니플하임 검불 컬렉션 관련 유저 불만",
+        "title": "블랙프라이데이 할인 티켓 지급 안내",
         "category": "BM",
         "bm_types": [
-          "GACHA"
+          "CONVENIENCE"
         ],
-        "facts": [],
-        "claims": [
+        "facts": [
           {
-            "text": "니플하임 검불 컬렉션 보상(감불·푸서 7강 등)이 비싼데 명중 등 주요 효율이 아니라서 가치가 낮다는 불만 제기",
+            "text": "블랙프라이데이 마지막 혜택으로 PC 클라이언트 전용 20%·30% 할인 티켓이 우편으로 지급된다.",
             "evidence_ids": [
-              "46273d4b6cd31478a82eacd85438425b7220c1d45aefc8090891f05ddef5c9cc"
+              "509fa419dc69d1055d9d7d19fee9618bbd9881935de004943eaf24a33561141f"
             ]
           },
           {
-            "text": "컬렉션 달성을 위해 열쇠 구입을 사실상 강요당하는 수준이라는 주장",
+            "text": "할인 티켓은 3,300원 초과 유료상품에만 적용되며, 우편 수령 시 펄 상점 '보유 중인 할인 티켓'에 보관된다.",
             "evidence_ids": [
-              "46273d4b6cd31478a82eacd85438425b7220c1d45aefc8090891f05ddef5c9cc"
+              "509fa419dc69d1055d9d7d19fee9618bbd9881935de004943eaf24a33561141f"
+            ]
+          },
+          {
+            "text": "티켓은 우편에서 수령 후 7일 이내 사용 가능하고, 12월 8일 업데이트 점검 전까지 우편에서 수령할 수 있다.",
+            "evidence_ids": [
+              "509fa419dc69d1055d9d7d19fee9618bbd9881935de004943eaf24a33561141f"
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "지금 시작해도 괜찮은가, 12월 새 시즌 이벤트를 기다려 시작할지 고민된다는 의견이 있다.",
+            "evidence_ids": [
+              "a7f4d9dda80480f777ceab07baaa20cbb3a489ff0afcb1598a650ab6d6954806"
             ]
           }
         ],
         "interpretation": [
           {
-            "text": "유저는 컬렉션 보상과 비용 대비 효용(실제 전투 효율성)에 불만을 표하며, 수집을 위한 추가 비용이 과도하다고 인식하는 것으로 보인다",
+            "text": "PC 클라이언트 전용 및 우편 수령·7일 유효 조건은 모바일 이용자와 장기 미접속자에게 할인 적용 기회가 제한될 수 있음을 시사한다.",
             "evidence_ids": [
-              "46273d4b6cd31478a82eacd85438425b7220c1d45aefc8090891f05ddef5c9cc"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [
-          "컬렉션 열쇠의 유료/무료 구성 및 공식 보상 설명과의 정확한 차이",
-          "공식이 해당 컬렉션 보상 구성이나 획득 난이도에 대해 이미 안내했는지 여부"
-        ],
-        "evidence": [
-          {
-            "evidence_id": "46273d4b6cd31478a82eacd85438425b7220c1d45aefc8090891f05ddef5c9cc",
-            "classification": "PLAYER_CLAIM",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317428",
-            "published_at": "2026-11-28T20:51:04+09:00",
-            "collected_at": "2026-11-29T12:42:09.141818+09:00",
-            "content_hash": "f4d8ac7a6202ecaad4a0c61751726ea1ed6f030c0fea39d8a9a5954ce9bc81a8",
-            "source_type": "PUBLIC_COMMUNITY"
-          }
-        ]
-      },
-      {
-        "title": "오딘 캐릭터 밸런스에 대한 과도성 제기",
-        "category": "CHARACTER",
-        "bm_types": [],
-        "facts": [],
-        "claims": [
-          {
-            "text": "오딘(캐릭터)이 광역·탈진·은신에 높은 유지력과 강한 패시브를 가져 과도하게 강하다는 주장",
-            "evidence_ids": [
-              "a4c09568e5f66320cd4c4ecee775db46d3aa4e860893898f2b8f8be439d47ee4"
+              "509fa419dc69d1055d9d7d19fee9618bbd9881935de004943eaf24a33561141f"
             ]
           },
           {
-            "text": "특정 스킬(새크리파이스)·무적 효과가 있어 밸런스 문제를 야기한다는 불만",
+            "text": "플레이어 문의는 12월 새 시즌·이벤트 일정에 따른 시작 시점 고민을 반영하며, 공식 새 시즌 공지는 확인되지 않았다.",
             "evidence_ids": [
-              "a4c09568e5f66320cd4c4ecee775db46d3aa4e860893898f2b8f8be439d47ee4"
-            ]
-          }
-        ],
-        "interpretation": [
-          {
-            "text": "유저는 오딘의 스킬 조합과 생존성이 게임 내 다른 캐릭터 대비 지나치게 강하다고 인식하고 있어 밸런스 조정 요구가 존재한다",
-            "evidence_ids": [
-              "a4c09568e5f66320cd4c4ecee775db46d3aa4e860893898f2b8f8be439d47ee4"
+              "a7f4d9dda80480f777ceab07baaa20cbb3a489ff0afcb1598a650ab6d6954806",
+              "509fa419dc69d1055d9d7d19fee9618bbd9881935de004943eaf24a33561141f"
             ]
           }
         ],
         "conflicts": [],
         "unknowns": [
-          "공식 밸런스 자료나 패치 노트에서 오딘 관련 조정·설명 여부",
-          "해당 캐릭터의 실전 성능이 통계적으로 다른 캐릭터 대비 유의미하게 높은지 여부"
+          "12월 새 시즌 일정 및 해당 이벤트의 구체적 내용·시작일은 이번 자료에서 공식 확인되지 않는다."
         ],
         "evidence": [
           {
-            "evidence_id": "a4c09568e5f66320cd4c4ecee775db46d3aa4e860893898f2b8f8be439d47ee4",
+            "evidence_id": "509fa419dc69d1055d9d7d19fee9618bbd9881935de004943eaf24a33561141f",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=667951&pageNo=1",
+            "published_at": "2026-11-30T00:00:00+09:00",
+            "collected_at": "2026-11-30T13:09:12.782459+09:00",
+            "content_hash": "5e8550cd8b3b41ff1b67c1c290a9592fe0072eae5d77ac0bbad3dcbd60e2924f",
+            "source_type": "OFFICIAL_HOMEPAGE"
+          },
+          {
+            "evidence_id": "a7f4d9dda80480f777ceab07baaa20cbb3a489ff0afcb1598a650ab6d6954806",
             "classification": "PLAYER_CLAIM",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317427",
-            "published_at": "2026-11-28T20:37:54+09:00",
-            "collected_at": "2026-11-29T12:42:09.141818+09:00",
-            "content_hash": "79b67fe7ea912c9416e681c69585d7aa5318b1495615db15fc832d838e74cf91",
+            "url": "https://gall.dcinside.com/board/view/?id=blackdesertmobile&no=334437",
+            "published_at": "2026-11-28T22:17:39+09:00",
+            "collected_at": "2026-11-30T13:10:06.777580+09:00",
+            "content_hash": "121513d9b2b4e5e1614021f3a06dd090b90958501b680d06531d4e0fce0a16d8",
             "source_type": "PUBLIC_COMMUNITY"
           }
         ]
       }
     ],
-    "lineage-m": [],
-    "epic-seven": [
+    "odin-valhalla-rising": [
       {
-        "title": "공식 YouTube에 그랜드파이널·12월 업데이트·세계관 영상 동시 공개",
-        "category": "MARKETING",
+        "title": "오딘 광장 이달의 키워드 Vol.6 공개",
+        "category": "UPDATE",
         "bm_types": [],
         "facts": [
           {
-            "text": "공식 YouTube에 'E7WC 2026 그랜드 파이널' 영상이 게시되었다.",
+            "text": "공식 영상은 2026년 11월 주요 이슈로 클래스 밸런스 소식이 포함되었다고 안내한다.",
             "evidence_ids": [
-              "684f3faffcf4101c6510d14f7b184ed0f5d5046efd7eda88a04eb46af6ff51d3"
+              "73a7d6c22f574873017f4b399cbd49b42a00ba1139f09f6d408dde280382e3ba"
             ]
           },
           {
-            "text": "공식 YouTube에 '아르티나 키우기! 에픽세븐 12월 업데이트 영상'이 게시되었다.",
+            "text": "공식 영상은 다양한 편의성(UX/UI) 개선 소식이 이번 리포트에 포함되었다고 안내한다.",
             "evidence_ids": [
-              "b2ec69525998077dea1a964cc1be3e2db1e55384b5469c18cf6fddf4678186fb"
+              "73a7d6c22f574873017f4b399cbd49b42a00ba1139f09f6d408dde280382e3ba"
             ]
           },
           {
-            "text": "공식 YouTube에 '에픽세븐 초 압축 세계관 1화 - 집행관이란?' 영상이 게시되었다.",
+            "text": "공식 영상은 시스템 및 콘텐츠 정교화 관련 소식이 이번 리포트에 포함되었다고 안내한다.",
             "evidence_ids": [
-              "93d2ff8af3599c679f9c091d14cc915e610c4321bf2bedc791492a39267187b8"
+              "73a7d6c22f574873017f4b399cbd49b42a00ba1139f09f6d408dde280382e3ba"
             ]
           }
         ],
         "claims": [],
         "interpretation": [
           {
-            "text": "여러 공식 영상이 같은 일자에 게시되어 대외 홍보·콘텐츠 안내(대회, 업데이트, 세계관 소개)를 병행한 것으로 보인다.",
+            "text": "공식 채널은 향후 패치·운영 공지의 핵심 항목으로 밸런스 조정, 편의성 개선, 시스템 정교화를 우선 소개하고 있다.",
             "evidence_ids": [
-              "684f3faffcf4101c6510d14f7b184ed0f5d5046efd7eda88a04eb46af6ff51d3",
-              "b2ec69525998077dea1a964cc1be3e2db1e55384b5469c18cf6fddf4678186fb",
-              "93d2ff8af3599c679f9c091d14cc915e610c4321bf2bedc791492a39267187b8"
+              "73a7d6c22f574873017f4b399cbd49b42a00ba1139f09f6d408dde280382e3ba"
+            ]
+          },
+          {
+            "text": "영상은 상세 내용 확인을 위해 공식 카페의 추가 공지를 참고할 것을 명시하고 있다.",
+            "evidence_ids": [
+              "73a7d6c22f574873017f4b399cbd49b42a00ba1139f09f6d408dde280382e3ba"
             ]
           }
         ],
@@ -136,171 +122,218 @@
         "unknowns": [],
         "evidence": [
           {
-            "evidence_id": "684f3faffcf4101c6510d14f7b184ed0f5d5046efd7eda88a04eb46af6ff51d3",
+            "evidence_id": "73a7d6c22f574873017f4b399cbd49b42a00ba1139f09f6d408dde280382e3ba",
             "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/watch?v=lwW_Cohj54Y",
-            "published_at": "2026-11-28T16:19:33+09:00",
-            "collected_at": "2026-11-29T12:41:46.422875+09:00",
-            "content_hash": "5c271c4db7b1be7f381d8a2f8cc27fbcdca70b4c96779292c3777aa892800c4d",
-            "source_type": "OFFICIAL_YOUTUBE"
-          },
-          {
-            "evidence_id": "93d2ff8af3599c679f9c091d14cc915e610c4321bf2bedc791492a39267187b8",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/watch?v=LSteh3_h8dI",
-            "published_at": "2026-11-28T13:25:46+09:00",
-            "collected_at": "2026-11-29T12:41:46.422875+09:00",
-            "content_hash": "52e93a45bb2a9191508619eadae145a1042b9e91e47922c8b2a3f366d2c1a44e",
-            "source_type": "OFFICIAL_YOUTUBE"
-          },
-          {
-            "evidence_id": "b2ec69525998077dea1a964cc1be3e2db1e55384b5469c18cf6fddf4678186fb",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/watch?v=AMI5hPMt5tw",
-            "published_at": "2026-11-28T16:15:04+09:00",
-            "collected_at": "2026-11-29T12:41:46.422875+09:00",
-            "content_hash": "31f232c8073061f422c7a16a2ceccbbc543f017eeb7ffb04372898dde14fba71",
+            "url": "https://www.youtube.com/shorts/DxiYrKJYxnE",
+            "published_at": "2026-11-30T10:37:24+09:00",
+            "collected_at": "2026-11-30T13:09:42.755904+09:00",
+            "content_hash": "d940357d96ac14925608d97b47385481021b6bee3b878437ea2b7798106c0cc4",
             "source_type": "OFFICIAL_YOUTUBE"
           }
         ]
-      },
+      }
+    ],
+    "seven-knights-rebirth": [
       {
-        "title": "선택소환·가루상점 관련 유저 주장(이바나 픽업·향로 구매 동작)",
-        "category": "CHARACTER",
+        "title": "11월 30일 최신 버전 업데이트 배포 안내",
+        "category": "UPDATE",
         "bm_types": [],
-        "facts": [],
-        "claims": [
+        "facts": [
           {
-            "text": "선택소환에서 이바나 지정 후 가루상점에 240개로 향로가 등록되며 7일마다 동일 픽업으로 재수급된다는 주장이 제기되었다.",
+            "text": "공식 커뮤니티에 11월 30일(월) AOS·iOS·PC 최신 버전 업데이트 빌드 배포 예정 안내가 게시되었다.",
             "evidence_ids": [
-              "d8bfe95560c3cdeb5eeed24fa145ff58a1b29e8056788b237b68c0fb556e1b2d"
-            ]
-          },
-          {
-            "text": "유저는 픽업 변경 직후에는 가루상점 리필이 안 되다가 1~2일 후에 다시 아티가 들어온다고 관찰을 보고했다.",
-            "evidence_ids": [
-              "d8bfe95560c3cdeb5eeed24fa145ff58a1b29e8056788b237b68c0fb556e1b2d"
+              "9cbd044be3aa0d577d4b4a07ce6d05d77474ad1a05ba90c8fcb0320e9e0eb8cd"
             ]
           }
         ],
+        "claims": [],
         "interpretation": [
           {
-            "text": "해당 게시글은 플레이어 관찰·경험을 바탕으로 한 주장으로, 공식 확인 없이 게임 내 상점 동작 주기나 예외 동작을 설명하고 있다.",
+            "text": "유저에게 앱스토어·플레이스토어·갤럭시 스토어에서 수동 업데이트 권고가 포함되어 있어 배포 직후 미업데이트로 인한 접속·안정성 문의가 발생할 수 있다.",
             "evidence_ids": [
-              "d8bfe95560c3cdeb5eeed24fa145ff58a1b29e8056788b237b68c0fb556e1b2d"
+              "9cbd044be3aa0d577d4b4a07ce6d05d77474ad1a05ba90c8fcb0320e9e0eb8cd"
             ]
           }
         ],
         "conflicts": [],
         "unknowns": [
-          "해당 관찰이 전체 서버·계정에 공통 적용되는지 여부는 공개 공식 근거가 없어 확인되지 않았다.",
-          "가루상점 리필 지연의 기술적 원인(의도된 설계 여부 또는 서버·캐시 반영 지연 등)은 공개 근거가 없다."
+          "업데이트에 포함된 세부 수정 항목과 각 플랫폼별 배포 시차에 대한 공식 상세 목록"
         ],
         "evidence": [
           {
-            "evidence_id": "d8bfe95560c3cdeb5eeed24fa145ff58a1b29e8056788b237b68c0fb556e1b2d",
-            "classification": "PLAYER_CLAIM",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2768719",
-            "published_at": "2026-11-29T10:26:05+09:00",
-            "collected_at": "2026-11-29T12:42:09.141818+09:00",
-            "content_hash": "33db5cfe0f1292116595015ccb513f9a92cfc77a59e6ed32532452b9206c00e0",
-            "source_type": "PUBLIC_COMMUNITY"
+            "evidence_id": "9cbd044be3aa0d577d4b4a07ce6d05d77474ad1a05ba90c8fcb0320e9e0eb8cd",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://forum.netmarble.com/sena_rebirth/view/20/2567",
+            "published_at": "2026-11-30T11:43:02.972000+09:00",
+            "collected_at": "2026-11-30T13:09:12.782459+09:00",
+            "content_hash": "5741bc5d202959ec562022581e59cb1098b4fa262777928500a135175fcddd91",
+            "source_type": "OFFICIAL_COMMUNITY"
+          }
+        ]
+      },
+      {
+        "title": "11/26 업데이트 후 확인된 현상 및 수정 진행 안내",
+        "category": "MAINTENANCE",
+        "bm_types": [],
+        "facts": [
+          {
+            "text": "공식 커뮤니티에 11월 26일 적용된 업데이트 후 확인된 현상들이 공지되고 원인 확인 및 수정이 진행 중이라는 안내가 게시되었다.",
+            "evidence_ids": [
+              "cc62f06faaae97f46ec3b21afbba3f1e5412b15a4e8431e0995bf04cdb5a9db1"
+            ]
+          }
+        ],
+        "claims": [],
+        "interpretation": [
+          {
+            "text": "11월 26일 업데이트 관련 이슈가 별도 공지로 관리되고 있으며, 운영 측에서 수정 완료 시점에 다시 공지할 계획임이 명시되어 있다.",
+            "evidence_ids": [
+              "cc62f06faaae97f46ec3b21afbba3f1e5412b15a4e8431e0995bf04cdb5a9db1"
+            ]
+          }
+        ],
+        "conflicts": [
+          {
+            "text": "11/26 확인 현상 공지는 11/30 11:45에 수정된 것으로 표기되어 있어, 문제 공지·수정 공지의 게시 시점과 업데이트 배포(11/30 11:43) 간 시간 관계에 차이가 존재한다.",
+            "evidence_ids": [
+              "cc62f06faaae97f46ec3b21afbba3f1e5412b15a4e8431e0995bf04cdb5a9db1",
+              "9cbd044be3aa0d577d4b4a07ce6d05d77474ad1a05ba90c8fcb0320e9e0eb8cd"
+            ]
+          }
+        ],
+        "unknowns": [
+          "확인된 현상의 구체적 항목별 영향 범위와 임시 대응(우회) 방법의 유무"
+        ],
+        "evidence": [
+          {
+            "evidence_id": "9cbd044be3aa0d577d4b4a07ce6d05d77474ad1a05ba90c8fcb0320e9e0eb8cd",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://forum.netmarble.com/sena_rebirth/view/20/2567",
+            "published_at": "2026-11-30T11:43:02.972000+09:00",
+            "collected_at": "2026-11-30T13:09:12.782459+09:00",
+            "content_hash": "5741bc5d202959ec562022581e59cb1098b4fa262777928500a135175fcddd91",
+            "source_type": "OFFICIAL_COMMUNITY"
+          },
+          {
+            "evidence_id": "cc62f06faaae97f46ec3b21afbba3f1e5412b15a4e8431e0995bf04cdb5a9db1",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://forum.netmarble.com/sena_rebirth/view/11/2370",
+            "published_at": "2026-11-26T12:02:26.208000+09:00",
+            "collected_at": "2026-11-30T13:09:12.782459+09:00",
+            "content_hash": "14cb713e3eae40ba75e7e006e1c649f8d724dec1c55db3ceee57d5ea17f43723",
+            "source_type": "OFFICIAL_COMMUNITY"
           }
         ]
       }
     ],
     "nikke": [
       {
-        "title": "브래디: 산타 슈톨렌 프로필 영상 공개",
-        "category": "CHARACTER",
-        "bm_types": [],
+        "title": "12/3~12/31 퍼스트 크리스마스 이벤트·신규 코스튬·캐릭터 출시 예고",
+        "category": "BM",
+        "bm_types": [
+          "GACHA",
+          "COSMETIC",
+          "CHARACTER"
+        ],
         "facts": [
           {
-            "text": "공식 유튜브 쇼츠에 NIKKE 캐릭터 '브래디: 산타 슈톨렌' 프로필 영상이 게시되었다.",
+            "text": "퍼스트 크리스마스 이벤트가 12/3 점검 후부터 12/31 04:59까지 진행된다고 공지되었다.",
             "evidence_ids": [
-              "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7"
+              "1d0a5f95131c7d4c8f1226f3a70b075a0e6e6546a19ceb79cfbc216f78a615b3"
             ]
           },
           {
-            "text": "영상 설명에 제조 회사는 '테트라 라인', 소속 부대는 '쿠킹오일', 사용 무기는 '[SR] 야미 프레젠트'로 표기되어 있다.",
+            "text": "캐릭터 '키리: 블라인드 루돌프' 프로필이 공식 유튜브에 공개되었고 인앱 구매 문구가 포함되었다.",
             "evidence_ids": [
-              "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7"
+              "b9bb8a47469e359876299b3b35dd730e15a07de9aedd6d05e536c54aae2ad5ad"
             ]
           },
           {
-            "text": "영상 설명에 '인앱 구매(확률형 아이템 포함)' 문구가 포함되어 있다.",
+            "text": "로산나의 코스튬 '베일드 피오니'가 코스튬 픽으로 12/3 점검 후~12/31 04:59 기간 판매된다고 안내되었다.",
             "evidence_ids": [
-              "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7"
+              "d835c8430b06c86cabd34b562ba62b74d330eb119b5cf3f97a3fba2407a8099a"
             ]
           }
         ],
         "claims": [],
         "interpretation": [
           {
-            "text": "이번 게시물은 공식 캐릭터 소개용 자료로, 게임 내 캐릭터 정보와 관련된 공식 홍보 콘텐츠로 해석된다.",
+            "text": "공식 채널 세 곳(공식 커뮤니티, 공식 유튜브 프로필·코스튬 영상)이 동일 판매 기간과 인앱 구매 관련 문구를 포함해 출시·판매 일정을 안내하고 있다.",
             "evidence_ids": [
-              "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7"
-            ]
-          },
-          {
-            "text": "영상 설명의 인앱 구매 언급은 해당 캐릭터 관련 아이템·수단이 향후 BM과 연결될 가능성을示唆한다.",
-            "evidence_ids": [
-              "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [],
-        "evidence": [
-          {
-            "evidence_id": "63d044c39aaca4a00b4ed9f3814b000d0c3dc3bd688a8c0db5547ad9cc16eec7",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/shorts/Ansipbb7iS8",
-            "published_at": "2026-11-29T11:00:22+09:00",
-            "collected_at": "2026-11-29T12:41:46.422875+09:00",
-            "content_hash": "06131b6d389fd233c145d5d96550a9eb51fed66f268a332359009c47604d5dae",
-            "source_type": "OFFICIAL_YOUTUBE"
-          }
-        ]
-      }
-    ],
-    "trickcal-revive": [
-      {
-        "title": "신규 꼬까꼬까옷(영겁을 머금은 수정 꽃) 소개 영상 게시",
-        "category": "MARKETING",
-        "bm_types": [],
-        "facts": [
-          {
-            "text": "공식 유튜브 쇼츠에 '신규 꼬까꼬까옷 소개 - 영겁을 머금은 수정 꽃' 영상이 게시되었다.",
-            "evidence_ids": [
-              "2f83efd5bd3ec39a8185dbb6c30c75230ce0fe072104c766980dee8ce41b9777"
-            ]
-          }
-        ],
-        "claims": [],
-        "interpretation": [
-          {
-            "text": "공식 채널에서 의상(코스메틱) 신작을 짧은 영상으로 홍보한 것으로 보인다.",
-            "evidence_ids": [
-              "2f83efd5bd3ec39a8185dbb6c30c75230ce0fe072104c766980dee8ce41b9777"
+              "1d0a5f95131c7d4c8f1226f3a70b075a0e6e6546a19ceb79cfbc216f78a615b3",
+              "b9bb8a47469e359876299b3b35dd730e15a07de9aedd6d05e536c54aae2ad5ad",
+              "d835c8430b06c86cabd34b562ba62b74d330eb119b5cf3f97a3fba2407a8099a"
             ]
           }
         ],
         "conflicts": [],
         "unknowns": [
-          "제목만 공개되어 있어 해당 코스튬의 판매 여부 및 획득 방식이 명시되었는지 불명확하다.",
-          "영상 제목만으로 출시일(게임 내 적용 시점)이나 가격 정보가 확인되지 않는다.",
-          "해당 의상이 어느 캐릭터에 적용되는지 본문·자막을 확인하지 않았으므로 알 수 없다."
+          "이벤트·코스튬의 구체적 획득 확률이나 가격 정보는 공식 출처에 포함되어 있지 않다."
         ],
         "evidence": [
           {
-            "evidence_id": "2f83efd5bd3ec39a8185dbb6c30c75230ce0fe072104c766980dee8ce41b9777",
+            "evidence_id": "1d0a5f95131c7d4c8f1226f3a70b075a0e6e6546a19ceb79cfbc216f78a615b3",
             "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/shorts/MWUBFgiwuoY",
-            "published_at": "2026-11-28T14:00:04+09:00",
-            "collected_at": "2026-11-29T12:41:46.422875+09:00",
-            "content_hash": "ede2c91ca8be96bef40b0b2a28550d823f30b5f9ba12a2cc830b73db914cd9b4",
+            "url": "https://game.naver.com/lounge/nikke/board/detail/8525545",
+            "published_at": "2026-11-30T10:00:33+09:00",
+            "collected_at": "2026-11-30T13:09:12.782459+09:00",
+            "content_hash": "d7a71cc20f7cfc47e6fff9875da64594754f20241b21f4e8200c476f154d1bed",
+            "source_type": "OFFICIAL_COMMUNITY"
+          },
+          {
+            "evidence_id": "b9bb8a47469e359876299b3b35dd730e15a07de9aedd6d05e536c54aae2ad5ad",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://www.youtube.com/shorts/oONfvqA0Xtk",
+            "published_at": "2026-11-29T18:00:35+09:00",
+            "collected_at": "2026-11-30T13:09:42.755904+09:00",
+            "content_hash": "6da374a9c53a9fbf7f1aee42636da590b98b99bf266610c277c3b9f0180f6114",
             "source_type": "OFFICIAL_YOUTUBE"
+          },
+          {
+            "evidence_id": "d835c8430b06c86cabd34b562ba62b74d330eb119b5cf3f97a3fba2407a8099a",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://www.youtube.com/shorts/ikBtBYalXow",
+            "published_at": "2026-11-29T15:00:17+09:00",
+            "collected_at": "2026-11-30T13:09:42.755904+09:00",
+            "content_hash": "e1242d441b20d857b6846c63bfa9bd35f5e4ac7a3d77022141d02e844c4d4bf3",
+            "source_type": "OFFICIAL_YOUTUBE"
+          }
+        ]
+      },
+      {
+        "title": "아레나 무료티켓 반복 이용으로 순위 방해하는 플레이어 행태 주장",
+        "category": "CHARACTER",
+        "bm_types": [],
+        "facts": [],
+        "claims": [
+          {
+            "text": "한 이용자가 무료티켓 리필 시점(점검 직전·새벽 4:59)을 노려 반복적으로 특정 유저를 괴롭힌다는 공론이 제기되었다.",
+            "evidence_ids": [
+              "5e181ade5104839d805f72bca361d51a8ca7bde30decfc19eeac4f62104762e9"
+            ]
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "해당 주장은 운영·공정성 이슈에 해당할 수 있으나 공식 확인 문서는 제시되지 않았다.",
+            "evidence_ids": [
+              "5e181ade5104839d805f72bca361d51a8ca7bde30decfc19eeac4f62104762e9"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "unknowns": [
+          "이 행태의 빈도·영향 범위와 운영의 공식 대응 여부는 공개 근거에 없다."
+        ],
+        "evidence": [
+          {
+            "evidence_id": "5e181ade5104839d805f72bca361d51a8ca7bde30decfc19eeac4f62104762e9",
+            "classification": "PLAYER_CLAIM",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6587688",
+            "published_at": "2026-11-30T13:08:29+09:00",
+            "collected_at": "2026-11-30T13:10:06.777580+09:00",
+            "content_hash": "fd78815a70ede4c7585a66ac605c84ec1de81b4cd7963469558584f468c0673a",
+            "source_type": "PUBLIC_COMMUNITY"
           }
         ]
       }
