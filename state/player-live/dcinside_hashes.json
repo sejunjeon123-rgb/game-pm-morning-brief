@@ -17367,7 +17367,7 @@
       "title": "모바일 게임 하면서",
       "content_hash": "94ab08719fbc7305f62660127dbe69ea27e235478d98cd36ba9f55c7c7dd5f3c",
       "first_seen_at": "2026-11-25T14:24:29.373079+09:00",
-      "last_seen_at": "2026-11-30T13:10:06.777580+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
       "published_at": "2026-11-25T10:21:15+09:00"
     },
     "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317397": {
@@ -17376,7 +17376,7 @@
       "title": "오딘 운영꼬라질 보고도 오딘큐 ㅋㅋㅋㅋ",
       "content_hash": "74e173b5c5cef20c8ca43e48283fae14d7ca7b8e4a8c4f52d527062be2a872bc",
       "first_seen_at": "2026-11-25T14:24:29.373079+09:00",
-      "last_seen_at": "2026-11-25T14:24:29.373079+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
       "published_at": "2026-11-25T14:01:56+09:00"
     },
     "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317396": {
@@ -17394,7 +17394,7 @@
       "title": "오딘 큐 내년 1월 26일 출시라는데?",
       "content_hash": "58619291a24a732abf4de308a519849ce8757d03fe4f36a79c583a0a4e3b3eab",
       "first_seen_at": "2026-11-25T14:24:29.373079+09:00",
-      "last_seen_at": "2026-11-30T13:10:06.777580+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
       "published_at": "2026-11-24T22:57:31+09:00"
     },
     "https://gall.dcinside.com/board/view/?id=lineagem&no=404654": {
@@ -18458,6 +18458,231 @@
       "first_seen_at": "2026-11-30T13:10:06.777580+09:00",
       "last_seen_at": "2026-11-30T13:10:06.777580+09:00",
       "published_at": "2026-11-30T08:51:34+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=mabinogimobile&no=2180455": {
+      "game_id": "mabinogi-mobile",
+      "source_id": "mabinogi-mobile-dcinside",
+      "title": "중요) 내일 잊지말고 와라",
+      "content_hash": "2b85f87733917f40b83fb042841a9b5a2d8f067b9b3743ff5d6b4c42bf01aa5b",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:39:29+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=mabinogimobile&no=2180400": {
+      "game_id": "mabinogi-mobile",
+      "source_id": "mabinogi-mobile-dcinside",
+      "title": "티모야 뒤질래?",
+      "content_hash": "d0c5d94847a1846d1f0c5bb7d8a6651f76893dc426c42557f4702e90b884f202",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-11-30T18:35:32+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=mabinogimobile&no=2180355": {
+      "game_id": "mabinogi-mobile",
+      "source_id": "mabinogi-mobile-dcinside",
+      "title": "요즘 조선역사유튜브 보는데 꽹가리단은 유전인듯",
+      "content_hash": "5ac4a4d5008b31073eaa7bb5504bcc225da75fea66852c7aa3c32b629f891da5",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-11-29T23:30:47+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=blackdesertmobile&no=334443": {
+      "game_id": "black-desert-mobile",
+      "source_id": "black-desert-mobile-dcinside",
+      "title": "7~8년전 하다가 다시 해볼라는데",
+      "content_hash": "82eb23bdbb543ce93ed97500e7d31eacce3797f51d427ec0bb245d69e61655e6",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T16:56:11+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=blackdesertmobile&no=334439": {
+      "game_id": "black-desert-mobile",
+      "source_id": "black-desert-mobile-dcinside",
+      "title": "전서버 동접 50명은 대긴하냐? ㅋㅋ",
+      "content_hash": "770968764751c6933e08f6ae645d6e7d6993e1b95ff9133b896d063beee6f0ff",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-11-30T15:50:31+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317440": {
+      "game_id": "odin-valhalla-rising",
+      "source_id": "odin-valhalla-rising-dcinside",
+      "title": "흥하는건 ㅈㄴ 어렵다",
+      "content_hash": "a04d30b26239db7add7178d2e71b746de2ceb94c0941743b949842d627ec1299",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T17:55:04+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317439": {
+      "game_id": "odin-valhalla-rising",
+      "source_id": "odin-valhalla-rising-dcinside",
+      "title": "무탑 리뉴얼 하는 이유",
+      "content_hash": "8831f80b27809d556c447497999b0ba35b1a8c8480ee9402b68e958ef5f1f57c",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T17:49:28+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317395": {
+      "game_id": "odin-valhalla-rising",
+      "source_id": "odin-valhalla-rising-dcinside",
+      "title": "오딘은 물린 애들이나 빠는거지 ㅋㅋㅋ",
+      "content_hash": "bda2f39def8bf7df93d93a55650e4cfd3e632006d015ba7c5171bb7040a0de04",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-11-25T08:31:19+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=lineagem&no=405032": {
+      "game_id": "lineage-m",
+      "source_id": "lineage-m-dcinside",
+      "title": "180만 영스판매 이벤트 언제부터임?",
+      "content_hash": "d36b3629299187d65f4d9cef5d0ad3e49136a555674d9309a2081d6a2af14af8",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:38:08+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=lineagem&no=405012": {
+      "game_id": "lineage-m",
+      "source_id": "lineage-m-dcinside",
+      "title": "무과금 신섭 기란 왕관뜸 ㅅㅅㅅㅅㅅ",
+      "content_hash": "1669710e3e8ee9306864e6d15e1e45fd4ad2ec14ee1344b666898029eb65869e",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T17:09:24+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=lineagem&no=404990": {
+      "game_id": "lineage-m",
+      "source_id": "lineage-m-dcinside",
+      "title": "(공지) 레거시서버 유저는 갤러리 이용 금지입니다.",
+      "content_hash": "6385f80e1f6dd8d08761c72e4d8712f1d5b85159599633388aa80b58449e72b5",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T12:38:28+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1426196": {
+      "game_id": "seven-knights-rebirth",
+      "source_id": "seven-knights-rebirth-dcinside",
+      "title": "야 희빵",
+      "content_hash": "4d70dc724fd48c3fd70fce8fd4aa5a984f682fada724440943dd63fe9e1f479d",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:42:11+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1426186": {
+      "game_id": "seven-knights-rebirth",
+      "source_id": "seven-knights-rebirth-dcinside",
+      "title": "0턴 ㅈㄴ 파멸적이네",
+      "content_hash": "94a47cf68bf10f1749f59793ef8b8239880ce2b773cc81e1846f584f5c31d238",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:31:47+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1426105": {
+      "game_id": "seven-knights-rebirth",
+      "source_id": "seven-knights-rebirth-dcinside",
+      "title": "강포 1빔 컷, 0턴",
+      "content_hash": "f56ffc8679ee9dde553ba6ac3538bd41be74dd7d584e28fa10538a2fc9e911f2",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T19:03:49+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2770675": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "지오 적중 100으로만 쓰면 기각 공장판으로씀?",
+      "content_hash": "02ffcf2419093e70da2d5b7deee18d170c1f370e24cd5f986a621888252a43ed",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:38:58+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2770674": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "프시케 개사기임 이유있음",
+      "content_hash": "0224f88ec68a7e14fc599f45a1b5bf66618869467c560babeba846046f729f14",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:38:30+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2770638": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "이게 루나야 시발련들아 컄ㅋㅋㅋㅋㅋㅋㅋ",
+      "content_hash": "5d12eb2734291ed25ce3aad912cb5ddf46865417383f2c439434fd7be665c77d",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:03:01+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2770617": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "공략글 추천)이것만 알아도 당신은 에갤 고수",
+      "content_hash": "ab56484c06cca7fd98dba113cb721187f2549a6d7c6fafabc6505992cd4e6e76",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T19:37:01+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6592676": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "가챠돌리고싶다",
+      "content_hash": "a9cdf45b67ad93e65b23c4d82b6b6ed0f72e17e979a1dcd205e6e2608067ded7",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:43:47+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6592675": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "근데 남자도 밤티라는 말 씀?",
+      "content_hash": "103e86b71b7fa20511e2ffd193ee4a05db995b6ec23785a5b51719832ee1bc8a",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:43:45+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6592647": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "●구멍 ○구멍",
+      "content_hash": "ab5a93f56c5551a6801637cef2087d65cdedbc6c5e6e6e72fec723c3eb390299",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:31:23+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6592624": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "메이드 버닝엄 코스프레",
+      "content_hash": "4a53a29de070ce3846524e93a98432975d43fb81987e2b4ef1cade82995868e7",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:25:40+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3980132": {
+      "game_id": "trickcal-revive",
+      "source_id": "trickcal-revive-dcinside",
+      "title": "섹스를 부르는 몸매",
+      "content_hash": "f5468d93d747376454a9cbe011da9db94bedb35f9b9adb1b3bf2d9352f28e337",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:43:51+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3980059": {
+      "game_id": "trickcal-revive",
+      "source_id": "trickcal-revive-dcinside",
+      "title": "타겜) 교주님 지금 벌받는중인건 기억하시죠?",
+      "content_hash": "3b71f8577dcd7653f0ec0f89c2d1f5000d62d3fcf784d4850c1284e3cd47ff56",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T20:06:40+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3980042": {
+      "game_id": "trickcal-revive",
+      "source_id": "trickcal-revive-dcinside",
+      "title": "교주❤️❗❓ 느껴져❤️❓❓❗ 느껴지지❤️❗❤️❗❤️❗❓❗",
+      "content_hash": "60b217b7a10b827d93d1d3787ae89bb1c1bcf2de0df0a0cd9b244674fcc604cf",
+      "first_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "last_seen_at": "2026-12-01T20:43:54.818035+09:00",
+      "published_at": "2026-12-01T19:58:52+09:00"
     }
   }
 }
