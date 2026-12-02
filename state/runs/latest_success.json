@@ -1,6 +1,6 @@
 {
-  "brief_date_kst": "2026-12-01",
-  "generated_at": "2026-12-01T20:45:23.956307+09:00",
+  "brief_date_kst": "2026-12-03",
+  "generated_at": "2026-12-03T03:12:07.361431+09:00",
   "mode": "automatic",
   "destinations": [
     "slack",
