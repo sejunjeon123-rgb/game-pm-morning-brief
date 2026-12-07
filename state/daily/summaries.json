@@ -1,240 +1,55 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "version": "compact-v1-relevance-v2",
   "games": {
-    "black-desert-mobile": [
-      {
-        "title": "2026 칼페온 연회 이벤트 예고(확률형아이템 포함)",
-        "category": "EVENT",
-        "bm_types": [],
-        "facts": [
-          {
-            "text": "공식 유튜브에 2026 칼페온 연회 초대 영상이 공개되었으며, 겨울 칼페온에서 새 이야기를 준비 중이라고 안내했다.",
-            "evidence_ids": [
-              "37722e605964f09a3f829e8b632b22b689ac57fe420f7b66955515ea401080dc"
-            ]
-          },
-          {
-            "text": "영상 제목 및 설명에 '[확률형아이템포함]' 문구가 표시되어 이벤트에 확률형 아이템이 포함됨을 표기했다.",
-            "evidence_ids": [
-              "37722e605964f09a3f829e8b632b22b689ac57fe420f7b66955515ea401080dc"
-            ]
-          }
-        ],
-        "claims": [],
-        "interpretation": [
-          {
-            "text": "공식 채널 발표는 이벤트 개최와 확률형아이템 포함을 명시하므로 업데이트에 관련 BM 요소가 도입될 가능성이 있다.",
-            "evidence_ids": [
-              "37722e605964f09a3f829e8b632b22b689ac57fe420f7b66955515ea401080dc"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [
-          "정확한 이벤트 시작·종료 일시 및 진행 기간",
-          "확률형아이템의 종류·확률·유료 여부 등 구체적 BM 설계",
-          "이벤트 보상·참여 조건 및 플랫폼별 적용 범위"
-        ],
-        "evidence": [
-          {
-            "evidence_id": "37722e605964f09a3f829e8b632b22b689ac57fe420f7b66955515ea401080dc",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/watch?v=INaVfNE-SfY",
-            "published_at": "2026-12-05T21:00:00+09:00",
-            "collected_at": "2026-12-06T12:53:45.820192+09:00",
-            "content_hash": "67eee6d7e05c9e75fb3912c904f9a56a4416b520c85ba48883a81137a6a49ece",
-            "source_type": "OFFICIAL_YOUTUBE"
-          }
-        ]
-      }
-    ],
     "lineage-m": [],
     "epic-seven": [
       {
-        "title": "e7WC2026 홍보 YouTube 쇼츠 공개",
-        "category": "MARKETING",
+        "title": "불법 프로그램·버그 악용 계정 168,310건 영구제한 공지",
+        "category": "NOTICE",
         "bm_types": [],
         "facts": [
           {
-            "text": "공식 유튜브 쇼츠 '필! 살! 화룡승천!'이 게시되었으며 영상 설명에 '확률형 아이템 포함' 문구와 다운로드·브랜드 사이트·공식 커뮤니티 링크가 포함되어 있다.",
+            "text": "운영진은 불법 프로그램 사용 및 버그 악용 등 운영정책 위반 계정 168,310개에 대해 영구 제한을 진행했다고 공지했다.",
             "evidence_ids": [
-              "bf0f13279fb77a94a354fcd9196521a24324e39b2c5b8b4c743a2576489577cc"
-            ]
-          }
-        ],
-        "claims": [],
-        "interpretation": [
-          {
-            "text": "해당 영상은 e7wc2026 관련 홍보성 콘텐츠로 분류되며 시청자를 공식 다운로드 경로와 브랜드 사이트·커뮤니티로 유도한다.",
-            "evidence_ids": [
-              "bf0f13279fb77a94a354fcd9196521a24324e39b2c5b8b4c743a2576489577cc"
+              "d39269a6595cc3ca6f40aae87d390119c510281559c6d2ca177a63cfd112f200"
             ]
           },
           {
-            "text": "영상 설명의 '확률형 아이템 포함' 표기는 해당 홍보물에 확률형 아이템 관련 고지가 명시되어 있음을 의미한다.",
+            "text": "공지에는 제재 대상 수와 영구 제한 조치가 명시되어 있으며, 명단은 첨부 파일로 확인 가능하다고 적혔다.",
             "evidence_ids": [
-              "bf0f13279fb77a94a354fcd9196521a24324e39b2c5b8b4c743a2576489577cc"
+              "d39269a6595cc3ca6f40aae87d390119c510281559c6d2ca177a63cfd112f200"
             ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [],
-        "evidence": [
+          },
           {
-            "evidence_id": "bf0f13279fb77a94a354fcd9196521a24324e39b2c5b8b4c743a2576489577cc",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/shorts/so-2liMjRmw",
-            "published_at": "2026-12-05T18:00:01+09:00",
-            "collected_at": "2026-12-06T12:53:45.820192+09:00",
-            "content_hash": "f0661eb9e611caeded8f2e630f3dd32fe7be2954d698e1756e1aaa3149879c5c",
-            "source_type": "OFFICIAL_YOUTUBE"
-          }
-        ]
-      }
-    ],
-    "nikke": [
-      {
-        "title": "AGF 2026 스페셜 밴드 미니 콘서트 영상 공개",
-        "category": "EVENT",
-        "bm_types": [],
-        "facts": [
-          {
-            "text": "공식 YouTube에 AGF 2026 현장 스페셜 밴드 미니 콘서트 공연 영상이 공개되었음(행사 기간 12/4~12/6).",
+            "text": "운영측은 게임 재화는 서버 데이터로 실제 사용 불가능하며 향후에도 모니터링을 통해 강력히 조치하겠다고 밝혔다.",
             "evidence_ids": [
-              "76c774a0be7b2900ac7c4ad67e460b5905200c680d2977f68398653fdc610f8a"
+              "d39269a6595cc3ca6f40aae87d390119c510281559c6d2ca177a63cfd112f200"
             ]
           }
         ],
         "claims": [],
         "interpretation": [
           {
-            "text": "공식 영상은 행사 현장 분위기와 공연 곡을 홍보하는 목적의 콘텐츠로 보임.",
+            "text": "공식 공지는 대규모 제재와 재화 조작에 대한 서버 기반 설명을 동시에 제시해 제재 근거 및 기술적 방어선을 함께 알리고 있다.",
             "evidence_ids": [
-              "76c774a0be7b2900ac7c4ad67e460b5905200c680d2977f68398653fdc610f8a"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [],
-        "evidence": [
-          {
-            "evidence_id": "76c774a0be7b2900ac7c4ad67e460b5905200c680d2977f68398653fdc610f8a",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/shorts/NdiMPwSxj6c",
-            "published_at": "2026-12-05T18:30:33+09:00",
-            "collected_at": "2026-12-06T12:53:45.820192+09:00",
-            "content_hash": "21235448d175f3df324cc91e5997082b75e5747f4a2123920eca2ef07a96dfae",
-            "source_type": "OFFICIAL_YOUTUBE"
-          }
-        ]
-      }
-    ],
-    "trickcal-revive": [
-      {
-        "title": "숨바꼬띠 주말특집 영상(공식 YouTube 숏) 공개",
-        "category": "MARKETING",
-        "bm_types": [],
-        "facts": [
-          {
-            "text": "공식 YouTube 숏 '[주말특집] 숨바꼬띠 #트릭컬 #주말특집'이 2026-12-05에 공개되었다.",
-            "evidence_ids": [
-              "a50dbab948a4f19c6d84eae117b10e42c0131213df1cf2dc9a9e5df387997c9e"
-            ]
-          }
-        ],
-        "claims": [],
-        "interpretation": [
-          {
-            "text": "공식 채널에서 짧은 형식의 프로모션 영상이 게시되어 사용자 노출·홍보 활동이 이어질 가능성이 있다.",
-            "evidence_ids": [
-              "a50dbab948a4f19c6d84eae117b10e42c0131213df1cf2dc9a9e5df387997c9e"
+              "d39269a6595cc3ca6f40aae87d390119c510281559c6d2ca177a63cfd112f200"
             ]
           }
         ],
         "conflicts": [],
         "unknowns": [
-          "해당 영상의 상세 내용이나 추가 공식 안내(캠페인 연계 등)가 있는지 여부"
+          "제재된 계정 목록의 상세 조건(유형별 분류·사례)과 이의신청 처리 절차·결과에 대한 구체적 설명은 공지에 포함되어 있지 않음."
         ],
         "evidence": [
           {
-            "evidence_id": "a50dbab948a4f19c6d84eae117b10e42c0131213df1cf2dc9a9e5df387997c9e",
+            "evidence_id": "d39269a6595cc3ca6f40aae87d390119c510281559c6d2ca177a63cfd112f200",
             "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/shorts/M36T7ZLUmag",
-            "published_at": "2026-12-05T14:00:10+09:00",
-            "collected_at": "2026-12-06T12:53:45.820192+09:00",
-            "content_hash": "5a18b3a4bcfabb6535a34dd32a369ba7813cc660fdeab44af936f1aecb03975b",
-            "source_type": "OFFICIAL_YOUTUBE"
-          }
-        ]
-      },
-      {
-        "title": "커뮤니티 내 유저 주최 대회 및 경품 안내 게시물 다수",
-        "category": "EVENT",
-        "bm_types": [],
-        "facts": [],
-        "claims": [
-          {
-            "text": "갤러리 게시물에서 '파워타워 최강자 대회'라는 유저 주최 대회가 열리며 구글 기프트카드 등 실물·금전성 경품을 제시하고 참가 조건을 공지했다.",
-            "evidence_ids": [
-              "2c385f118c3ac8e389ef0a46fe4e9f91d60c9e604f9315d9455c249c6b185d68"
-            ]
-          },
-          {
-            "text": "다른 게시물에서는 '끝걸대회'라는 유저 대회를 개최하며 구글플레이권·굿즈 등 실물·디지털 경품과 참가·인증 방식 및 기간을 상세히 안내했다.",
-            "evidence_ids": [
-              "c6b835206e923d14c72030bff098d79e41e3837f80b56ccf9ac053536835ef44"
-            ]
-          }
-        ],
-        "interpretation": [
-          {
-            "text": "커뮤니티 내 유저 주최 대회가 다수 확인되며 경품(금전성·실물) 제시는 운영정책·법규(경품성 행사 기준)와 연관된 이슈가 될 수 있다.",
-            "evidence_ids": [
-              "2c385f118c3ac8e389ef0a46fe4e9f91d60c9e604f9315d9455c249c6b185d68",
-              "c6b835206e923d14c72030bff098d79e41e3837f80b56ccf9ac053536835ef44"
-            ]
-          },
-          {
-            "text": "인증 방식·개인 신원 노출 우려·배송·상품 지급 책임 주체 불명 등 운영상 리스크가 존재할 가능성이 있다.",
-            "evidence_ids": [
-              "c6b835206e923d14c72030bff098d79e41e3837f80b56ccf9ac053536835ef44",
-              "2c385f118c3ac8e389ef0a46fe4e9f91d60c9e604f9315d9455c249c6b185d68"
-            ]
-          }
-        ],
-        "conflicts": [
-          {
-            "text": "두 게시물은 상이한 참가 조건·상품·인증 방식을 제시하며(예: 경품 종류·인증 사진·영상 권장 여부), 세부 규칙이 다르다.",
-            "evidence_ids": [
-              "2c385f118c3ac8e389ef0a46fe4e9f91d60c9e604f9315d9455c249c6b185d68",
-              "c6b835206e923d14c72030bff098d79e41e3837f80b56ccf9ac053536835ef44"
-            ]
-          }
-        ],
-        "unknowns": [
-          "해당 유저 대회들이 게임사 공식 허가를 받았는지 여부",
-          "상품 지급 주체의 신원·지급 이력 및 실제 배송 완료 여부",
-          "대회 참가자가 주장하는 인증 방식의 진위 및 보안성"
-        ],
-        "evidence": [
-          {
-            "evidence_id": "2c385f118c3ac8e389ef0a46fe4e9f91d60c9e604f9315d9455c249c6b185d68",
-            "classification": "PLAYER_CLAIM",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3988096",
-            "published_at": "2026-12-04T23:50:58+09:00",
-            "collected_at": "2026-12-06T12:54:04.826001+09:00",
-            "content_hash": "9b47e25d16da9a3fad58671b3c5166ba6e2b8057f146d56bac48641a5c381156",
-            "source_type": "PUBLIC_COMMUNITY"
-          },
-          {
-            "evidence_id": "c6b835206e923d14c72030bff098d79e41e3837f80b56ccf9ac053536835ef44",
-            "classification": "PLAYER_CLAIM",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3980466",
-            "published_at": "2026-12-01T23:59:35+09:00",
-            "collected_at": "2026-12-06T12:54:04.826001+09:00",
-            "content_hash": "8f1e01e6c9edf759176b94e73a2accab3315431d170ae9f67325096a66843961",
-            "source_type": "PUBLIC_COMMUNITY"
+            "url": "https://page.onstove.com/epicseven/kr/view/14663666",
+            "published_at": "2026-12-04T18:00:00.829000+09:00",
+            "collected_at": "2026-12-07T13:12:00.458808+09:00",
+            "content_hash": "9dc97f5ea5b681752459cf3acc5fb83a388775dd760b0d2ebc4877d8115c9530",
+            "source_type": "OFFICIAL_COMMUNITY"
           }
         ]
       }
