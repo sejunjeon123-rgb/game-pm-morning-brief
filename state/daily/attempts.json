@@ -1,8 +1,12 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "games": {
+    "black-desert-mobile": "attempted",
     "odin-valhalla-rising": "attempted",
     "lineage-m": "attempted",
-    "epic-seven": "attempted"
+    "seven-knights-rebirth": "attempted",
+    "epic-seven": "attempted",
+    "nikke": "attempted",
+    "trickcal-revive": "attempted"
   }
 }
