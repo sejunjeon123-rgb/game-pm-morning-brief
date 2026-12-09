@@ -18924,7 +18924,7 @@
       "title": "서버는 바람 길드는 가모스",
       "content_hash": "56aaccbbacf10ed79c8337a20cf1b755e49cb1f4fa33260f6ba5bfef5536d171",
       "first_seen_at": "2026-12-04T07:05:11.927123+09:00",
-      "last_seen_at": "2026-12-08T17:09:30.991984+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
       "published_at": "2026-12-04T01:29:29+09:00"
     },
     "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317456": {
@@ -19320,7 +19320,7 @@
       "title": "fact> 현상 유지하면 오딘 수명 1년 정도 본다 이유 있음 오딘q내는 이유",
       "content_hash": "58605d7643010734bcfe3718ba882e6cb84e89ce914903880dd231aacc9a52f3",
       "first_seen_at": "2026-12-05T13:15:31.905583+09:00",
-      "last_seen_at": "2026-12-08T17:09:30.991984+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
       "published_at": "2026-12-05T02:47:38+09:00"
     },
     "https://gall.dcinside.com/board/view/?id=lineagem&no=405341": {
@@ -19644,7 +19644,7 @@
       "title": "계정은 오늘이 제일비싸다",
       "content_hash": "26fb22bf513200565f0ed66e86d626ce5d9de5a0aa907fa7ecc7aa07cfcc3b62",
       "first_seen_at": "2026-12-07T13:13:00.261730+09:00",
-      "last_seen_at": "2026-12-07T13:13:00.261730+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
       "published_at": "2026-12-07T11:39:50+09:00"
     },
     "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317474": {
@@ -19662,7 +19662,7 @@
       "title": "오딘계정 오히려 돈주면 사준다",
       "content_hash": "ad964f0e981c2dec76340f9ce62662dafda6120af8eaf50a78ec923d619d9b6a",
       "first_seen_at": "2026-12-07T13:13:00.261730+09:00",
-      "last_seen_at": "2026-12-08T17:09:30.991984+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
       "published_at": "2026-12-06T14:55:25+09:00"
     },
     "https://gall.dcinside.com/board/view/?id=lineagem&no=405415": {
@@ -19878,7 +19878,7 @@
       "title": "이게임은 최종컨텐츠가 막피인거같음",
       "content_hash": "5eddb1039d89146db0a1733aa4b51ec93eb29da98324114cc1ff8ff9f1a18ad6",
       "first_seen_at": "2026-12-08T17:09:30.991984+09:00",
-      "last_seen_at": "2026-12-08T17:09:30.991984+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
       "published_at": "2026-12-07T21:24:20+09:00"
     },
     "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1431364": {
@@ -19997,6 +19997,213 @@
       "first_seen_at": "2026-12-08T17:09:30.991984+09:00",
       "last_seen_at": "2026-12-08T17:09:30.991984+09:00",
       "published_at": "2026-12-08T17:05:33+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=mabinogimobile&no=2180907": {
+      "game_id": "mabinogi-mobile",
+      "source_id": "mabinogi-mobile-dcinside",
+      "title": "뒷디코에 왜이렇게 예민하게 굴어 ?",
+      "content_hash": "32464e1c02a8d077efd806007aada0d679a638a23b4c1a74d7f6cccdfcce8411",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:14:10+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=mabinogimobile&no=2180836": {
+      "game_id": "mabinogi-mobile",
+      "source_id": "mabinogi-mobile-dcinside",
+      "title": "주돔 탄생과 댕겅전사 일대기",
+      "content_hash": "5be3e3ddc9bacf4e98c194294558b68c92c419fe3522232b4f71c5d670c7021b",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-08T22:21:15+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=mabinogimobile&no=2180824": {
+      "game_id": "mabinogi-mobile",
+      "source_id": "mabinogi-mobile-dcinside",
+      "title": "성별을 떠나서",
+      "content_hash": "07d4209f17cda7287228c16663455a2703353ee483334607fb4b3be6c815e4d3",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-08T20:21:03+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=blackdesertmobile&no=334457": {
+      "game_id": "black-desert-mobile",
+      "source_id": "black-desert-mobile-dcinside",
+      "title": "최근에 복귀해서 자사 돌림",
+      "content_hash": "57600280a40c0a676353bd9df0d5d3b7267f33b6ee56bb7051688a19742fca65",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T13:43:21+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=blackdesertmobile&no=334456": {
+      "game_id": "black-desert-mobile",
+      "source_id": "black-desert-mobile-dcinside",
+      "title": "가모스 좆망했노",
+      "content_hash": "a1023d50e26f411628ac1d0ba8ea9ffae8a4035f9f2849cac34c50c26511ce74",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T11:42:21+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317487": {
+      "game_id": "odin-valhalla-rising",
+      "source_id": "odin-valhalla-rising-dcinside",
+      "title": "다크에덴이라고 앎?",
+      "content_hash": "56b3bcbcc9849336e61093928c95b84903c678f2523dee9e976901e23803e1a9",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:02:35+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=vhr&no=317486": {
+      "game_id": "odin-valhalla-rising",
+      "source_id": "odin-valhalla-rising-dcinside",
+      "title": "오딘큐?",
+      "content_hash": "abfec031d640b34e14799f114a295a2435751704f629b918a780ddae28a705be",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T15:10:52+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=lineagem&no=405536": {
+      "game_id": "lineage-m",
+      "source_id": "lineage-m-dcinside",
+      "title": "어떻게 기사 케어가 강화용기물약 출시냐고ㅋㅋㅋ",
+      "content_hash": "9678dded44c970b6834bb461ed07ef92312aa48b88cff78ea5bf90810c3c2565",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T15:19:52+09:00"
+    },
+    "https://gall.dcinside.com/board/view/?id=lineagem&no=405522": {
+      "game_id": "lineage-m",
+      "source_id": "lineage-m-dcinside",
+      "title": "이제 리부트는 좆된거네",
+      "content_hash": "6532a7f1b4d4333ef649cabb48b7712c6bfcddd2953b8f3fa5442574c4259795",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T11:05:18+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1432148": {
+      "game_id": "seven-knights-rebirth",
+      "source_id": "seven-knights-rebirth-dcinside",
+      "title": "아리스 효방 어느자리에 들어감?",
+      "content_hash": "0e8cc38b0768ef9a357aab79f47f73e578246dd7418e03612caa174d1cb9b37f",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:38:55+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1432096": {
+      "game_id": "seven-knights-rebirth",
+      "source_id": "seven-knights-rebirth-dcinside",
+      "title": "방덱이 존나 싸면 너네도 하든가 시발 ㅋㅋ",
+      "content_hash": "c892d20bd2b35f6597a23d0e904d3720e116081e0c95f0d79d6fdd3ced3bbfe7",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:04:04+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1432074": {
+      "game_id": "seven-knights-rebirth",
+      "source_id": "seven-knights-rebirth-dcinside",
+      "title": "방덱 편애 너무 심하다",
+      "content_hash": "4fdd3ba9e8b2b70269a1a7c334295e44eb31d8334d57ed3ff007f5dc4ec0d2c9",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T15:48:30+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2776669": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "아시발제발나도보세어목디보석바좀..",
+      "content_hash": "a8df9aa963f429b76588f29f16afeb3649a6ffc06fd84e6191552a47701bc741",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:36:13+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2776668": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "모로가 최단시간으로 월광전장 나올듯",
+      "content_hash": "83434274224864ded8e0a553090391113a5ecee646821998abb6f3c64c37f982",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:26:39+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2776654": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "혼부같은좆망컨텐츠는가성비라인까지만하는게이득임",
+      "content_hash": "77e57fec10f6da82ce67704562ce3c14824f057d07761ab35f281eb2e95b908d",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T15:54:49+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2776634": {
+      "game_id": "epic-seven",
+      "source_id": "epic-seven-dcinside",
+      "title": "영상으로 본 신규BM(에르마블) 신비사용량 유추",
+      "content_hash": "6d4e19f219dc82eea0245da035bb928f57e9fc4e4234eaa7eb8a7c6b25803398",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T15:00:11+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6621391": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "이런거 보면 니케 몸매는 은근 말이 될수도",
+      "content_hash": "1cbd093bff5253336608b8394d9bd5faa0e6d9ff7f8091e5c3625b1b9becc731",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:39:10+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6621390": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "대충 이번에 10% 컷이 보수적으로 잡으면 330정도일거 같은데",
+      "content_hash": "58f768c4e4835f31424ea15b386e01e3799b92d2dd2589802fdc8296defb89bb",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:39:08+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6621353": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "내 홍삼 우공합 150임",
+      "content_hash": "9bf3d64d00bb1223dd4a5c45c42602fd7a64b94487aeb0fdf415d6a8bd9f196d",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:25:12+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=gov&no=6621325": {
+      "game_id": "nikke",
+      "source_id": "nikke-dcinside",
+      "title": "12서코 양일 CR_23 바니걸 조아 부스 홍보합니다",
+      "content_hash": "9ff975ad268667b1406644bf7b3e346dc729480d8d4601cc0d209c0f637887fe",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:13:22+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3998948": {
+      "game_id": "trickcal-revive",
+      "source_id": "trickcal-revive-dcinside",
+      "title": "초밥 좋아할 것 같은 사도는 누구임",
+      "content_hash": "04cc5594015b276b8dc7bcc308a027b453088e38b5933285f8ceefb2245daedb",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:38:30+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3998936": {
+      "game_id": "trickcal-revive",
+      "source_id": "trickcal-revive-dcinside",
+      "title": "슈로롱",
+      "content_hash": "5019a1ef0a3c92cde5ae00b5090c97da1c09e8247ee8a8ce15af7a63552d76de",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:30:56+09:00"
+    },
+    "https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3998890": {
+      "game_id": "trickcal-revive",
+      "source_id": "trickcal-revive-dcinside",
+      "title": "갤주그림",
+      "content_hash": "b9b4eb5d9a05aa290b251a452002ce61f54bcb3f2b4968b8d8c286d61a874309",
+      "first_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "last_seen_at": "2026-12-09T16:39:12.212737+09:00",
+      "published_at": "2026-12-09T16:06:48+09:00"
     }
   }
 }

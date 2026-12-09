@@ -1,126 +1,248 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "version": "compact-v1-relevance-v2",
   "games": {
-    "black-desert-mobile": [
+    "mabinogi-mobile": [
       {
-        "title": "12월 8일 업데이트 점검 공지·완료 및 보상 안내",
-        "category": "MAINTENANCE",
+        "title": "비공식 커뮤니티 내 운영·매크로 관련 주장",
+        "category": "NOTICE",
         "bm_types": [],
-        "facts": [
-          {
-            "text": "12월 8일(화) 업데이트 점검이 예정되어 점검 중 게임·공식채널 이용이 중단된다고 안내되었다.",
-            "evidence_ids": [
-              "f1160738ffb364efd609078eb0fdef218da3c12da159088fa1adc3e659383757"
-            ]
-          },
-          {
-            "text": "점검 연장 보상(아리엔의 영지 관리인·아리엔의 행운 상점(피버) 등)이 공지되었고, 일부 보상은 수령 기한을 명시했다.",
-            "evidence_ids": [
-              "f1160738ffb364efd609078eb0fdef218da3c12da159088fa1adc3e659383757"
-            ]
-          },
-          {
-            "text": "공식 안내에 '12월 8일 업데이트 점검이 완료되었다'는 문구가 포함되어 있다.",
-            "evidence_ids": [
-              "f1160738ffb364efd609078eb0fdef218da3c12da159088fa1adc3e659383757"
-            ]
-          }
-        ],
+        "facts": [],
         "claims": [
           {
-            "text": "점검이 예정보다 길게 이어져 이용 불편을 겪었다는 게시글(점검이 12:30까지 아닌가 등 불만).",
+            "text": "게시글 작성자는 커뮤니티 운영권(주딱) 이전과 운영 혼선, 특정 운영자 교체로 갤 운영이 혼란해졌다고 주장한다.",
             "evidence_ids": [
-              "77f9ff6eb0cc235451965b29696b33a030dc2df7a553303fbdac14d89d2868c6"
+              "9029fad0409c5ae2654ea208e3bedec8e58d87b7f1a3c4ef4aa87a85d098daa9"
+            ]
+          },
+          {
+            "text": "작성자는 일부 이용자가 AI 프롬프트를 공유해 매크로 생성법을 배포했으며 운영진(개발자) 측이 매크로 제재를 하지 않았다고 주장한다.",
+            "evidence_ids": [
+              "9029fad0409c5ae2654ea208e3bedec8e58d87b7f1a3c4ef4aa87a85d098daa9"
+            ]
+          },
+          {
+            "text": "게시글은 특정 이용자 평판과 갤 내부 분쟁(주딱·파딱·마이홈 점거 등)을 서술하며 이로 인해 커뮤니티 이탈과 분열이 발생했다고 주장한다.",
+            "evidence_ids": [
+              "9029fad0409c5ae2654ea208e3bedec8e58d87b7f1a3c4ef4aa87a85d098daa9"
             ]
           }
         ],
         "interpretation": [
           {
-            "text": "공식 공지에서는 점검 일시·완료 및 연장 보상 내용을 알렸으나, 이용자 게시글은 점검 종료 시점에 대해 혼선과 불만을 제기하고 있다.",
+            "text": "제공된 글은 개인 기억을 바탕으로 한 익명 커뮤니티 회고로, 사건 진위와 운영 대응 여부는 공식 확인이 필요하다.",
             "evidence_ids": [
-              "f1160738ffb364efd609078eb0fdef218da3c12da159088fa1adc3e659383757",
-              "77f9ff6eb0cc235451965b29696b33a030dc2df7a553303fbdac14d89d2868c6"
+              "9029fad0409c5ae2654ea208e3bedec8e58d87b7f1a3c4ef4aa87a85d098daa9"
             ]
-          }
-        ],
-        "conflicts": [
+          },
           {
-            "text": "공식 공지 중 하나는 점검 일시를 '09:00~12:30'으로 안내했으나 다른 공지에는 '점검이 완료되었다'와 '16:15 점검 완료' 문구가 있어 점검 종료 시각 표기가 상이하다.",
+            "text": "매크로 관련 주장은 플레이어가 제기한 의혹에 해당하므로 제재·탐지 적용 여부는 개발사 공식 자료로만 사실화할 수 있다.",
             "evidence_ids": [
-              "f1160738ffb364efd609078eb0fdef218da3c12da159088fa1adc3e659383757"
+              "9029fad0409c5ae2654ea208e3bedec8e58d87b7f1a3c4ef4aa87a85d098daa9"
             ]
           }
         ],
+        "conflicts": [],
         "unknowns": [
-          "이용자가 경험한 실제 대기 시간과 공식 공지의 점검 종료 표기(여러 공지 간 시점 표기 차이)가 구체적으로 어떻게 일치하는지 여부."
+          "해당 게시글에 적시된 사건들(운영권 이전 경위, 특정 사용자 행위, 매크로 제재 미실시 여부)의 공식 확인된 사실관계",
+          "게시글에서 언급된 매크로 유포의 규모·기술적 증거 및 실제 게임 내 영향 여부"
         ],
         "evidence": [
           {
-            "evidence_id": "77f9ff6eb0cc235451965b29696b33a030dc2df7a553303fbdac14d89d2868c6",
+            "evidence_id": "9029fad0409c5ae2654ea208e3bedec8e58d87b7f1a3c4ef4aa87a85d098daa9",
             "classification": "PLAYER_CLAIM",
-            "url": "https://gall.dcinside.com/board/view/?id=blackdesertmobile&no=334455",
-            "published_at": "2026-12-08T15:41:51+09:00",
-            "collected_at": "2026-12-08T17:09:30.991984+09:00",
-            "content_hash": "0657fca380ca792603c74d6ad4af1c7be364e0461f9478b4964000d6b6f4932c",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=mabinogimobile&no=2180836",
+            "published_at": "2026-12-08T22:21:15+09:00",
+            "collected_at": "2026-12-09T16:39:12.212737+09:00",
+            "content_hash": "5be3e3ddc9bacf4e98c194294558b68c92c419fe3522232b4f71c5d670c7021b",
             "source_type": "PUBLIC_COMMUNITY"
-          },
-          {
-            "evidence_id": "f1160738ffb364efd609078eb0fdef218da3c12da159088fa1adc3e659383757",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=668111&pageNo=1",
-            "published_at": "2026-12-07T00:00:00+09:00",
-            "collected_at": "2026-12-08T17:08:45.446313+09:00",
-            "content_hash": "da3c48ce6c1bbd6d5c46db5fd7a0c7546d2ecdb9d42a1ce8d586ab244f883e17",
-            "source_type": "OFFICIAL_HOMEPAGE"
           }
         ]
-      },
+      }
+    ],
+    "black-desert-mobile": [
       {
-        "title": "2026 칼페온 연회 이벤트·콘텐츠 안내",
-        "category": "EVENT",
+        "title": "일부 반려동물 등록증 보유자 게임 이용 불가 및 아이템 회수 안내",
+        "category": "NOTICE",
         "bm_types": [],
         "facts": [
           {
-            "text": "2026 칼페온 연회 이벤트가 D-5로 예고되었고, 드레스 코드(레드)와 포럼 참여 요청이 포함되어 있다.",
+            "text": "일부 반려동물 등록증을 보유한 이용자에게 게임 이용이 불가능한 현상이 확인되어 해당 아이템이 일시 회수되었다.",
             "evidence_ids": [
-              "1c8ebc7fee543aff0192f3427c8329f1d381c5531d051fb311788a19ecaf8ea5"
+              "cdcf805e6a5484481d658961efb68436892e17704f0d4ca05b1dcaa9b53bb969"
             ]
           },
           {
-            "text": "칼페온의 보물 상자 I·II 구매처와 구성품, 칼페온 낚시 이벤트 일정·황금 어장 시간 등이 공지되었다.",
+            "text": "회수된 아이템은 12월 15일 업데이트 점검 시 우편으로 재지급할 예정이라고 안내했다.",
             "evidence_ids": [
-              "1c8ebc7fee543aff0192f3427c8329f1d381c5531d051fb311788a19ecaf8ea5"
+              "cdcf805e6a5484481d658961efb68436892e17704f0d4ca05b1dcaa9b53bb969"
             ]
           },
           {
-            "text": "일부 이벤트 보상 교환처와 기간(예: 칼페온 낚시 12월 8일 점검 후~12월 15일 09:00)이 명시되어 있다.",
+            "text": "서비스팀은 현상 수정 시 공식 홈페이지를 통해 다시 안내하겠다고 공지했다.",
             "evidence_ids": [
-              "1c8ebc7fee543aff0192f3427c8329f1d381c5531d051fb311788a19ecaf8ea5"
+              "cdcf805e6a5484481d658961efb68436892e17704f0d4ca05b1dcaa9b53bb969"
             ]
           }
         ],
         "claims": [],
         "interpretation": [
           {
-            "text": "공식 이벤트 안내에는 다수의 기간·교환처·시간 정보가 포함되어 있어 운영 측에서는 이벤트별 사용 가능 시간과 교환처 관리를 준비해야 한다.",
+            "text": "공식 공지에 따르면 문제 발생 시점에 일부 계정의 아이템을 회수하고 재지급으로 보상하는 임시 조치를 취했다.",
             "evidence_ids": [
-              "1c8ebc7fee543aff0192f3427c8329f1d381c5531d051fb311788a19ecaf8ea5"
+              "cdcf805e6a5484481d658961efb68436892e17704f0d4ca05b1dcaa9b53bb969"
             ]
           }
         ],
         "conflicts": [],
         "unknowns": [
-          "이벤트 아이템·상자의 이용률이나 서버 과부하 등 실무 상 발생 여부는 공개 근거에 제시되어 있지 않다."
+          "문제가 발생한 근본 원인 세부 내용과 회수 대상의 정확한 범위(대상 계정 기준)는 공지에 명시되지 않았다."
         ],
         "evidence": [
           {
-            "evidence_id": "1c8ebc7fee543aff0192f3427c8329f1d381c5531d051fb311788a19ecaf8ea5",
+            "evidence_id": "cdcf805e6a5484481d658961efb68436892e17704f0d4ca05b1dcaa9b53bb969",
             "classification": "OFFICIAL_FACT",
-            "url": "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=668127&pageNo=1",
+            "url": "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=669043&pageNo=1",
+            "published_at": "2026-12-09T00:00:00+09:00",
+            "collected_at": "2026-12-09T16:37:49.869449+09:00",
+            "content_hash": "38a09b65c8fa89245759666c6f01e005727bb1afe79429746dfc3b5fe072b5ef",
+            "source_type": "OFFICIAL_HOMEPAGE"
+          }
+        ]
+      },
+      {
+        "title": "iOS 저사양 단말기에서 간헐적 접속 종료 현상(정상화 안내 포함)",
+        "category": "NOTICE",
+        "bm_types": [],
+        "facts": [
+          {
+            "text": "일부 저사양 iOS 단말기에서 간헐적으로 비정상 접속 종료되는 현상이 확인되었다.",
+            "evidence_ids": [
+              "234499426ecf546693e7126ddf4fec8486836d03d8bb4ac05155d9d3b22db54d"
+            ]
+          },
+          {
+            "text": "공지에는 해당 현상이 정상화되었음을 알리는 문구(정상화, 12/09 08:09)가 포함되어 있다.",
+            "evidence_ids": [
+              "234499426ecf546693e7126ddf4fec8486836d03d8bb4ac05155d9d3b22db54d"
+            ]
+          },
+          {
+            "text": "서비스팀은 수정 완료 시 공식 홈페이지를 통해 추가 안내하겠다고 밝혔다.",
+            "evidence_ids": [
+              "234499426ecf546693e7126ddf4fec8486836d03d8bb4ac05155d9d3b22db54d"
+            ]
+          }
+        ],
+        "claims": [],
+        "interpretation": [
+          {
+            "text": "공식 문구는 문제 발생 확인과 더불어 정상화 시점을 공지해 이용자 안내를 병행했음을 시사한다.",
+            "evidence_ids": [
+              "234499426ecf546693e7126ddf4fec8486836d03d8bb4ac05155d9d3b22db54d"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "unknowns": [
+          "정상화 판정의 범위(모든 영향을 받은 단말기 복구 여부)와 문제의 근본 원인은 공지에 상세히 적시되지 않았다."
+        ],
+        "evidence": [
+          {
+            "evidence_id": "234499426ecf546693e7126ddf4fec8486836d03d8bb4ac05155d9d3b22db54d",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=668646&pageNo=1",
             "published_at": "2026-12-08T00:00:00+09:00",
-            "collected_at": "2026-12-08T17:08:45.446313+09:00",
-            "content_hash": "5df38901f743dc7e273ed3c7a52e274626d308325a5094c3b53486bc7f99cc14",
+            "collected_at": "2026-12-09T16:37:49.869449+09:00",
+            "content_hash": "ec13f861d49fb1fe66e8e929b0065b0f410e932316f94b9cf0e8a3c0c18060cb",
+            "source_type": "OFFICIAL_HOMEPAGE"
+          }
+        ]
+      },
+      {
+        "title": "PC 클라이언트 런처 간헐적 실행 불가 안내(정상화 표기)",
+        "category": "NOTICE",
+        "bm_types": [],
+        "facts": [
+          {
+            "text": "간헐적으로 PC 클라이언트 런처를 통해 게임 실행이 불가한 현상이 확인되었다.",
+            "evidence_ids": [
+              "972587b33b7f62e5c0e3fa4d1cf87c18c1e7025414a3b8f9d40cde93e4c21ff6"
+            ]
+          },
+          {
+            "text": "공지에는 해당 현상이 정상화되었음을 알리는 표기가 포함되어 있다(12/08 20:32, 정상화).",
+            "evidence_ids": [
+              "972587b33b7f62e5c0e3fa4d1cf87c18c1e7025414a3b8f9d40cde93e4c21ff6"
+            ]
+          },
+          {
+            "text": "운영 측은 원인 확인 중이며 수정 완료 후 추가 공지하겠다고 밝혔다; iOS·Android는 정상 접속 가능하다고 안내했다.",
+            "evidence_ids": [
+              "972587b33b7f62e5c0e3fa4d1cf87c18c1e7025414a3b8f9d40cde93e4c21ff6"
+            ]
+          }
+        ],
+        "claims": [],
+        "interpretation": [
+          {
+            "text": "공지에서 모바일 환경은 정상이라고 명시해 PC 런처 문제를 우회할 수 있음을 안내했다.",
+            "evidence_ids": [
+              "972587b33b7f62e5c0e3fa4d1cf87c18c1e7025414a3b8f9d40cde93e4c21ff6"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "unknowns": [
+          "런처 문제의 구체적 원인, 영향을 받은 사용자 수와 재발 방지 계획은 공지에 포함되어 있지 않다."
+        ],
+        "evidence": [
+          {
+            "evidence_id": "972587b33b7f62e5c0e3fa4d1cf87c18c1e7025414a3b8f9d40cde93e4c21ff6",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=668360&pageNo=1",
+            "published_at": "2026-12-08T00:00:00+09:00",
+            "collected_at": "2026-12-09T16:37:49.869449+09:00",
+            "content_hash": "1863cc10103dd97d399e462bffb451d3ba7f7a1801409b2f5d8675c56332a836",
+            "source_type": "OFFICIAL_HOMEPAGE"
+          }
+        ]
+      }
+    ],
+    "odin-valhalla-rising": [
+      {
+        "title": "12/9(수) 정기 업데이트 상세 안내 게시",
+        "category": "UPDATE",
+        "bm_types": [],
+        "facts": [
+          {
+            "text": "오딘 공식 홈페이지에 12/9(수) 업데이트 상세 내역 안내 공지가 게시되었다.",
+            "evidence_ids": [
+              "c84b102df8e5c1be5a8d39cd21d55063799d65480f1ef205cf6a539c3d728774"
+            ]
+          }
+        ],
+        "claims": [],
+        "interpretation": [
+          {
+            "text": "공식 공지는 해당 날짜의 패치·변경점을 알리는 목적의 안내문으로 분류되며, 공지 본문 내용이 내부 우선 확인 자료다.",
+            "evidence_ids": [
+              "c84b102df8e5c1be5a8d39cd21d55063799d65480f1ef205cf6a539c3d728774"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "unknowns": [
+          "공지 본문 상세 항목(변경 내용·보상·버그 수정 등)의 구체적 영향과 이용자 반응 전반"
+        ],
+        "evidence": [
+          {
+            "evidence_id": "c84b102df8e5c1be5a8d39cd21d55063799d65480f1ef205cf6a539c3d728774",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://odin.kakaogames.com/odin/",
+            "published_at": "2026-12-09T00:00:00+09:00",
+            "collected_at": "2026-12-09T16:37:49.869449+09:00",
+            "content_hash": "16dc5a43dc2db9e2affc4c760df0cc257a85e63158da6a8db3c0b849afc8297a",
             "source_type": "OFFICIAL_HOMEPAGE"
           }
         ]
@@ -128,314 +250,238 @@
     ],
     "lineage-m": [
       {
-        "title": "네이버페이 3만원 이상 결제 시 10% 즉시할인 이벤트(12/9~12/22)",
+        "title": "신규 유료 패키지(마프르·아툰) 판매 안내",
         "category": "BM",
         "bm_types": [
-          "CURRENCY",
-          "CONVENIENCE"
+          "GACHA",
+          "CURRENCY"
         ],
         "facts": [
           {
-            "text": "이벤트 기간은 2026년 12월 9일(수)부터 12월 22일(화)까지다.",
+            "text": "마프르의 신비한 상자(11,000원)는 12월 9일 정기점검 후부터 12월 23일 정기점검 전까지 판매됩니다.",
             "evidence_ids": [
-              "3bd43cbf5465ad64bb01a1a1813e6b753b121dcf1d3d6e0a7acdaac1f8b0ccf1"
+              "4fe813b1697ab8ee3acd2fb6e97ff4b6f02c0754ba4b8eec66041689ef4f548e"
             ]
           },
           {
-            "text": "네이버페이로 3만원 이상 결제한 고객에게 결제금액의 10% 즉시할인(최대 5천원)을 1회 적용한다.",
+            "text": "아툰의 티켓 보급 상자(2,000다이아)와 아툰의 제작 증표(500다이아)도 동일 기간에 판매되며 구매 제한이 서버 통합 계정 기준으로 설정되어 있습니다.",
             "evidence_ids": [
-              "3bd43cbf5465ad64bb01a1a1813e6b753b121dcf1d3d6e0a7acdaac1f8b0ccf1"
+              "b70a421d28d6573c799f82917201cf119b49b53b62da0c715f477b14f02b839e"
             ]
           },
           {
-            "text": "이벤트는 예산 소진 시 조기종료될 수 있으며 종료 시 게시글 제목으로 안내한다고 명시되어 있다.",
+            "text": "각 패키지는 카드 제작 티켓·제작 증표·명예 코인 등 다종 보상과 제작 교환 목록을 포함합니다.",
             "evidence_ids": [
-              "3bd43cbf5465ad64bb01a1a1813e6b753b121dcf1d3d6e0a7acdaac1f8b0ccf1"
+              "4fe813b1697ab8ee3acd2fb6e97ff4b6f02c0754ba4b8eec66041689ef4f548e",
+              "b70a421d28d6573c799f82917201cf119b49b53b62da0c715f477b14f02b839e"
             ]
           }
         ],
         "claims": [],
         "interpretation": [
           {
-            "text": "공식 문서는 대상 서비스와 적용 조건(코인충전·직접결제 등) 및 예산 소진 시 조기종료 가능성을 명확히 안내하고 있다.",
+            "text": "상품 구성에 카드·픽업팩·제작 교환 요소가 포함되어 가챠형·제작형 BM을 동시에 포함한 패키지입니다.",
             "evidence_ids": [
-              "3bd43cbf5465ad64bb01a1a1813e6b753b121dcf1d3d6e0a7acdaac1f8b0ccf1"
+              "4fe813b1697ab8ee3acd2fb6e97ff4b6f02c0754ba4b8eec66041689ef4f548e",
+              "b70a421d28d6573c799f82917201cf119b49b53b62da0c715f477b14f02b839e"
             ]
           }
         ],
         "conflicts": [],
-        "unknowns": [
-          "이벤트 예산 소진 시점과 관련된 구체적 한도(총 예산액)는 공개되지 않았다."
-        ],
+        "unknowns": [],
         "evidence": [
           {
-            "evidence_id": "3bd43cbf5465ad64bb01a1a1813e6b753b121dcf1d3d6e0a7acdaac1f8b0ccf1",
+            "evidence_id": "4fe813b1697ab8ee3acd2fb6e97ff4b6f02c0754ba4b8eec66041689ef4f548e",
             "classification": "OFFICIAL_FACT",
-            "url": "https://lineagem.plaync.com/board/notice/view?articleId=6b1780c0784f350278104ff8",
-            "published_at": "2026-12-08T13:00:00.096000+09:00",
-            "collected_at": "2026-12-08T17:08:45.446313+09:00",
-            "content_hash": "d7d34f1db2b2e2ba60582a5cc033ed72a59fdd904136df42a9ee6affbf13f7e6",
+            "url": "https://lineagem.plaync.com/board/notice/view?articleId=6b185ab82882fec9dc91af36",
+            "published_at": "2026-12-09T04:30:00.001000+09:00",
+            "collected_at": "2026-12-09T16:37:49.869449+09:00",
+            "content_hash": "c355cecc65bbb613409a6f544905537e31b5a64a57c9394ace0db1380365a22d",
+            "source_type": "OFFICIAL_HOMEPAGE"
+          },
+          {
+            "evidence_id": "b70a421d28d6573c799f82917201cf119b49b53b62da0c715f477b14f02b839e",
+            "classification": "OFFICIAL_FACT",
+            "url": "https://lineagem.plaync.com/board/notice/view?articleId=6b185ab82882fec9dc91af33",
+            "published_at": "2026-12-09T04:30:00.001000+09:00",
+            "collected_at": "2026-12-09T16:37:49.869449+09:00",
+            "content_hash": "81d720c4dfd9648747e6343262cfaa180754cd1dbc629618274d5be839ae3d16",
             "source_type": "OFFICIAL_HOMEPAGE"
           }
         ]
       },
       {
-        "title": "정기점검 예고 — 상세 일정·업데이트 내용은 별도 공지 예정",
+        "title": "12월 9일 정기점검 완료 안내",
         "category": "MAINTENANCE",
         "bm_types": [],
         "facts": [
           {
-            "text": "2026년 12월 9일(수) 리니지M 정기점검이 예정되어 있으며, 상세 일정과 업데이트 내용은 12월 8일 중 별도 공지한다고 안내했다.",
+            "text": "12월 9일 정기점검이 완료되어 07:50부터 정상 접속이 가능하다고 공지되었습니다.",
             "evidence_ids": [
-              "b286d585f719f1a8c4cb37d8602e6b6f54e880b7cf80ee7f04ed875a89fee502"
+              "a9ee72ee33b6b9c8cdc2e95e30eaad330c2470d0e5dc0bb5c79fd6743d55f3cd"
             ]
           }
         ],
         "claims": [],
         "interpretation": [
           {
-            "text": "운영팀은 점검 당일 적용될 세부 패치·일정 정보를 사전공지로 추가 안내할 예정임을 공지했다.",
+            "text": "점검 공지는 점검 시간·업데이트 목적·종료 시각 변경 이력이 함께 안내된 문서입니다.",
             "evidence_ids": [
-              "b286d585f719f1a8c4cb37d8602e6b6f54e880b7cf80ee7f04ed875a89fee502"
+              "a9ee72ee33b6b9c8cdc2e95e30eaad330c2470d0e5dc0bb5c79fd6743d55f3cd"
             ]
           }
         ],
         "conflicts": [],
-        "unknowns": [
-          "점검의 구체적 시작·종료 시간과 적용될 업데이트(밸런스·콘텐츠·버그 수정 등)의 상세 항목은 아직 공개되지 않았다."
-        ],
+        "unknowns": [],
         "evidence": [
           {
-            "evidence_id": "b286d585f719f1a8c4cb37d8602e6b6f54e880b7cf80ee7f04ed875a89fee502",
+            "evidence_id": "a9ee72ee33b6b9c8cdc2e95e30eaad330c2470d0e5dc0bb5c79fd6743d55f3cd",
             "classification": "OFFICIAL_FACT",
-            "url": "https://lineagem.plaync.com/board/notice/view?articleId=6b1691b0421a3ddd202149d5",
-            "published_at": "2026-12-07T20:00:00.558000+09:00",
-            "collected_at": "2026-12-08T17:08:45.446313+09:00",
-            "content_hash": "3902e19eac222f2557447a3e6487f30465cf7b572829e345c413d01355d94008",
+            "url": "https://lineagem.plaync.com/board/notice/view?articleId=6b17e3302882fec9dc91af00",
+            "published_at": "2026-12-08T20:00:00.764000+09:00",
+            "collected_at": "2026-12-09T16:37:49.869449+09:00",
+            "content_hash": "a0c605f696bd19a7a0670ca3995f357423d865a280fab0746fa8fd46d5c0e567",
             "source_type": "OFFICIAL_HOMEPAGE"
-          }
-        ]
-      },
-      {
-        "title": "유저 문의: 마력의기운 제작 제한(계정·서버통합 관련) 해석 요청",
-        "category": "CHARACTER",
-        "bm_types": [],
-        "facts": [],
-        "claims": [
-          {
-            "text": "마력의기운으로 아이템 제작 시 서버통합·계정한정 관련 규정이 0/7이면 주당·월간 또는 영구 제작 제한을 의미하는지 문의하고 있다.",
-            "evidence_ids": [
-              "253801c703046ee37325dc989c80de81edc222d0b8880a59369a5d0aede86b09"
-            ]
-          }
-        ],
-        "interpretation": [
-          {
-            "text": "게시글은 규정의 표시(예: 0/7)가 주당·월간·영구 제한 중 어느 의미인지 명확하지 않아 운영의 공식 해석을 요구하고 있다(크리에이터 분석).",
-            "evidence_ids": [
-              "253801c703046ee37325dc989c80de81edc222d0b8880a59369a5d0aede86b09"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [
-          "공식 문서상 '0/7' 표기의 정확한 의미(주간 한도·월간 한도·영구 제한 여부)는 확인되지 않았다.",
-          "서버통합 적용 방식과 계정한정 규칙이 실제로 어떻게 작동하는지에 대한 공식 설명이 공개되지 않았다."
-        ],
-        "evidence": [
-          {
-            "evidence_id": "253801c703046ee37325dc989c80de81edc222d0b8880a59369a5d0aede86b09",
-            "classification": "PLAYER_CLAIM",
-            "url": "https://gall.dcinside.com/board/view/?id=lineagem&no=405484",
-            "published_at": "2026-12-08T17:02:34+09:00",
-            "collected_at": "2026-12-08T17:09:30.991984+09:00",
-            "content_hash": "2d8c93d2035c2c9446c54e3d89ea8bfb6696d1398813a859e94e9e765a4baf0b",
-            "source_type": "PUBLIC_COMMUNITY"
           }
         ]
       }
     ],
     "seven-knights-rebirth": [
       {
-        "title": "신규 캐릭터 '기드온' 공식 소개 영상 공개",
-        "category": "CHARACTER",
+        "title": "12월 10일(목) 점검 안내",
+        "category": "MAINTENANCE",
         "bm_types": [],
         "facts": [
           {
-            "text": "공식 영상에서 기드온은 자신과 존재를 망각해 서서히 망령화한다고 소개된다.",
+            "text": "공식 공지에서 12월 10일(목) 업데이트를 위한 점검이 예정되어 있음을 안내했다.",
             "evidence_ids": [
-              "e0a706679a98714dfa32e5313fddc52b34071d43c16096bcd5a7ada691bb3a82"
+              "f7702052e2910bbc23a4ce2f7042b493dc44781a4b767fb3d21e4f146fd6c855"
             ]
           },
           {
-            "text": "기드온은 모든 기억을 잃고 인간에게 복수해야 한다는 사명만 남았다고 설명된다.",
+            "text": "점검 일정은 12월 10일(목) 07:30 ~ 12:00 (UTC+9)로 공지되었다.",
             "evidence_ids": [
-              "e0a706679a98714dfa32e5313fddc52b34071d43c16096bcd5a7ada691bb3a82"
-            ]
-          },
-          {
-            "text": "기드온은 쥬다스와 함께 인간을 멸하기 위해 충성을 맹세한다고 공식적으로 표기된다.",
-            "evidence_ids": [
-              "e0a706679a98714dfa32e5313fddc52b34071d43c16096bcd5a7ada691bb3a82"
+              "f7702052e2910bbc23a4ce2f7042b493dc44781a4b767fb3d21e4f146fd6c855"
             ]
           }
         ],
         "claims": [],
-        "interpretation": [],
+        "interpretation": [
+          {
+            "text": "예정된 점검 시간은 약 4시간 30분으로, 해당 시간대에 서비스 이용이 제한될 것으로 보인다.",
+            "evidence_ids": [
+              "f7702052e2910bbc23a4ce2f7042b493dc44781a4b767fb3d21e4f146fd6c855"
+            ]
+          }
+        ],
         "conflicts": [],
         "unknowns": [],
         "evidence": [
           {
-            "evidence_id": "e0a706679a98714dfa32e5313fddc52b34071d43c16096bcd5a7ada691bb3a82",
+            "evidence_id": "f7702052e2910bbc23a4ce2f7042b493dc44781a4b767fb3d21e4f146fd6c855",
             "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/watch?v=iupMQ-hTCVg",
-            "published_at": "2026-12-07T18:00:36+09:00",
-            "collected_at": "2026-12-08T17:09:10.876178+09:00",
-            "content_hash": "712f3fabe867789ce4d69750b06d2dedb8f73d344145a182302cfa6193d068cb",
-            "source_type": "OFFICIAL_YOUTUBE"
+            "url": "https://forum.netmarble.com/sena_rebirth/view/20/2698",
+            "published_at": "2026-12-08T18:00:12.165000+09:00",
+            "collected_at": "2026-12-09T16:37:49.869449+09:00",
+            "content_hash": "608e5a743ad05d169e3b30201c64a7b37658673dd89b0ec1affb73f40b3b7eef",
+            "source_type": "OFFICIAL_COMMUNITY"
           }
         ]
       }
     ],
     "epic-seven": [
       {
-        "title": "E7WC 2026 그랜드파이널 리캡 영상 공개",
-        "category": "UPDATE",
-        "bm_types": [],
-        "facts": [
-          {
-            "text": "공식 유튜브에 'RECAP : E7WC 2026 GRAND FINAL' 영상이 게시되었고 영상 설명에 확률형 아이템 포함 및 공식 사이트·커뮤니티 링크가 안내됨.",
-            "evidence_ids": [
-              "a572f32f94bf2456fe352d232f4c800a5852567f40f7e7a8e0380f946af32e84"
-            ]
-          }
+        "title": "신규 BM(에르마블) 예상 신비 소모량 추정 공유",
+        "category": "BM",
+        "bm_types": [
+          "GACHA",
+          "CURRENCY"
         ],
-        "claims": [],
-        "interpretation": [
-          {
-            "text": "공식 리캡 영상 공개는 대회 결과 및 홍보 자료 제공 차원으로 파악되며 영상 설명에 확률형 아이템 안내가 포함되어 있어 BM 관련 안내도 병기된 상태임.",
-            "evidence_ids": [
-              "a572f32f94bf2456fe352d232f4c800a5852567f40f7e7a8e0380f946af32e84"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [],
-        "evidence": [
-          {
-            "evidence_id": "a572f32f94bf2456fe352d232f4c800a5852567f40f7e7a8e0380f946af32e84",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://www.youtube.com/shorts/KBu6YdLLHtg",
-            "published_at": "2026-12-08T12:00:00+09:00",
-            "collected_at": "2026-12-08T17:09:10.876178+09:00",
-            "content_hash": "295b1aeb4bc91b7d167d276dbadd4dd13c62056aba8b829472719556d799f8f1",
-            "source_type": "OFFICIAL_YOUTUBE"
-          }
-        ]
-      },
-      {
-        "title": "플레이어 게시글: 저항·적중 계산식 및 확률 산출 주장",
-        "category": "NOTICE",
-        "bm_types": [],
         "facts": [],
         "claims": [
           {
-            "text": "게시글 작성자는 게임 내 적중·저항 계산식을 '시전자 적중% + 100% - 피격자 저항%'로 설명하고, 예시 수치로 디버프 저항 확률 및 복수 디버프 동시 적용 확률을 계산해 제시함.",
+            "text": "글 작성자는 영상 화면을 바탕으로 최초 무료 1뽑을 제외한 총 24뽑 구조라 가정해 신비 소모를 계산했다고 주장한다.",
             "evidence_ids": [
-              "94a20080208a0fdba088f9bcc56d2bed6fd1085592b64bb276b7c347aebb5931"
+              "748adf382b9656218c0d66cb94574007e243cd85c005df7bcb97fb39bb050669"
+            ]
+          },
+          {
+            "text": "작성자는 1뽑 시작 전 신비 4550개, 21뽑 시작 전 신비 700개(보드 수령 후)라 표기되어 사실상 20뽑에 4550개를 사용했다고 추정했다고 주장한다.",
+            "evidence_ids": [
+              "748adf382b9656218c0d66cb94574007e243cd85c005df7bcb97fb39bb050669"
+            ]
+          },
+          {
+            "text": "AI 계산 결과 킹우 전 장비(6종)를 모두 뽑으려면 총 25뽑(최초 무료 포함)이 필요하며 필요 신비량은 5,500~5,550개로 추정된다고 주장한다.",
+            "evidence_ids": [
+              "748adf382b9656218c0d66cb94574007e243cd85c005df7bcb97fb39bb050669"
             ]
           }
         ],
         "interpretation": [
           {
-            "text": "커뮤니티 글은 특정 수치에 기반한 확률 계산을 제시해 전투 결과 예측을 시도하고 있으나, 해당 계산식의 공식 확인 여부는 제시되지 않았음.",
+            "text": "해당 게시물은 영상 화면과 작성자의 계산을 기반으로 한 개인 추정이며 공식 수치나 확정 구조를 제시하는 근거로 보기 어렵다.",
             "evidence_ids": [
-              "94a20080208a0fdba088f9bcc56d2bed6fd1085592b64bb276b7c347aebb5931"
+              "748adf382b9656218c0d66cb94574007e243cd85c005df7bcb97fb39bb050669"
+            ]
+          },
+          {
+            "text": "작성자는 보드 보상(700)과 올보드 패이백(500)을 합해 총 1,200개를 회수하면 모든 보상을 타먹을 경우 실소비는 4,300~4,350개가 될 수 있다고 계산했다고 제시한다.",
+            "evidence_ids": [
+              "748adf382b9656218c0d66cb94574007e243cd85c005df7bcb97fb39bb050669"
+            ]
+          },
+          {
+            "text": "게시물에선 22뽑부터 가격이 상승할 가능성을 언급해 제시된 수치가 최소값일 수 있다고 표기하고 있다.",
+            "evidence_ids": [
+              "748adf382b9656218c0d66cb94574007e243cd85c005df7bcb97fb39bb050669"
             ]
           }
         ],
         "conflicts": [],
         "unknowns": [
-          "제시된 적중·저항 계산식이 공식 문서나 개발자 확인을 통해 검증된 것인지 여부",
-          "해당 계산식이 모든 스킬·상태이상 유형에 일관적으로 적용되는지 여부"
+          "해당 BM의 공식 뽑기 구조(정확한 뽑수, 단계별 비용, 보상 회수량)가 공개되었는지 여부와 공식 수치는 확인되지 않음",
+          "영상 화면의 수치 해석(4550, 700 등)이 원문 영상에서 정확히 어떻게 표시되었는지와 그 의미는 검증되지 않음",
+          "22뽑부터 실제로 가격이 상승하는지 여부와 상승 폭은 공식 발표가 필요함"
         ],
         "evidence": [
           {
-            "evidence_id": "94a20080208a0fdba088f9bcc56d2bed6fd1085592b64bb276b7c347aebb5931",
+            "evidence_id": "748adf382b9656218c0d66cb94574007e243cd85c005df7bcb97fb39bb050669",
             "classification": "PLAYER_CLAIM",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2776102",
-            "published_at": "2026-12-08T16:11:33+09:00",
-            "collected_at": "2026-12-08T17:09:30.991984+09:00",
-            "content_hash": "5432106a7bf2f49b8719509857a15923c88171841881f12d230d9051095f43da",
-            "source_type": "PUBLIC_COMMUNITY"
-          }
-        ]
-      },
-      {
-        "title": "플레이어 게시글: 특정 픽(보율) 성능 관련 주장",
-        "category": "NOTICE",
-        "bm_types": [],
-        "facts": [],
-        "claims": [
-          {
-            "text": "게시글 작성자는 '보율 1픽이 정답이었다'며 보율을 선택한 진영의 덱 밸류가 '버그 수준'이라고 주장함.",
-            "evidence_ids": [
-              "8fdba0f61e29a73e2d88bffda868547303fefd057d6d3e6edf54b5482f2c12a9"
-            ]
-          }
-        ],
-        "interpretation": [
-          {
-            "text": "해당 게시글은 특정 캐릭터 선택의 성능이 지나치게 강력하다고 체감 기반으로 주장하고 있으나, 이는 작성자 개인의 관찰·의견 표명으로 공식적 밸런스 문제 확인과는 별개임.",
-            "evidence_ids": [
-              "8fdba0f61e29a73e2d88bffda868547303fefd057d6d3e6edf54b5482f2c12a9"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [
-          "보율 픽의 실제 밸런스·성능이 통계적 근거나 공식 분석으로 뒷받침되는지 여부",
-          "해당 주장과 관련한 다른 다수 사용자 반응 또는 신고·검증 사례 존재 여부"
-        ],
-        "evidence": [
-          {
-            "evidence_id": "8fdba0f61e29a73e2d88bffda868547303fefd057d6d3e6edf54b5482f2c12a9",
-            "classification": "PLAYER_CLAIM",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2776147",
-            "published_at": "2026-12-08T17:06:51+09:00",
-            "collected_at": "2026-12-08T17:09:30.991984+09:00",
-            "content_hash": "b823da41f252f161a67efd6dddbd38197ce96dcfdd73f3a1da68eb22e3c74ecc",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=epicseven&no=2776634",
+            "published_at": "2026-12-09T15:00:11+09:00",
+            "collected_at": "2026-12-09T16:39:12.212737+09:00",
+            "content_hash": "6d4e19f219dc82eea0245da035bb928f57e9fc4e4234eaa7eb8a7c6b25803398",
             "source_type": "PUBLIC_COMMUNITY"
           }
         ]
       }
     ],
-    "nikke": [],
-    "trickcal-revive": [
+    "nikke": [
       {
-        "title": "3주년 발자취 인증 이벤트 당첨자 안내 및 개인정보 수집 기간",
+        "title": "니케 오케스트라 콘서트 한국 공연·티켓 안내",
         "category": "EVENT",
         "bm_types": [],
         "facts": [
           {
-            "text": "공식 커뮤니티에 3주년 발자취 인증 이벤트 당첨자 명단과 경품(아크릴 디오라마 3종 등) 안내를 게시했다.",
+            "text": "공식 커뮤니티 공지에서 〈승리의 여신: 니케〉 오케스트라 콘서트 'Echoes of Eternity'의 한국 공연 일정(2027-03-20~21, 고양아람누리 아람극장)을 안내했다.",
             "evidence_ids": [
-              "eb10893616ce3166310360135b9c746432711195fae52f746a3290578be035cc"
+              "003a4c58024ffef83470f10242cd864797009510d30de018ff7436afff5db80d"
             ]
           },
           {
-            "text": "당첨자 개인정보 수집 기간을 공지 시점부터 2026-12-18 23:59까지로 명시하고 배송을 위해 당첨자에 한해 개인정보를 수집한다고 밝혔다.",
+            "text": "동 공지에 티켓 예매 시작일을 2026-12-15(화)로 공지하고 예매 및 공연 상세 링크를 안내했다.",
             "evidence_ids": [
-              "eb10893616ce3166310360135b9c746432711195fae52f746a3290578be035cc"
+              "003a4c58024ffef83470f10242cd864797009510d30de018ff7436afff5db80d"
             ]
           }
         ],
         "claims": [],
         "interpretation": [
           {
-            "text": "당첨자 안내문은 경품 배송을 위한 개인정보 수집 기간과 대상(당첨자 한정)을 명확히 제시하고 있다.",
+            "text": "공식 안내에 따라 해당 일정과 예매일은 운영 측이 발표한 공식 일정으로 내부 계획·홍보 일정에 반영할 필요가 있다.",
             "evidence_ids": [
-              "eb10893616ce3166310360135b9c746432711195fae52f746a3290578be035cc"
+              "003a4c58024ffef83470f10242cd864797009510d30de018ff7436afff5db80d"
             ]
           }
         ],
@@ -443,61 +489,12 @@
         "unknowns": [],
         "evidence": [
           {
-            "evidence_id": "eb10893616ce3166310360135b9c746432711195fae52f746a3290578be035cc",
+            "evidence_id": "003a4c58024ffef83470f10242cd864797009510d30de018ff7436afff5db80d",
             "classification": "OFFICIAL_FACT",
-            "url": "https://cafe.naver.com/f-e/cafes/30131231/articles/226182?boardtype=L&menuid=15&referrerAllArticles=false",
-            "published_at": "2026-12-08T17:00:54.947000+09:00",
-            "collected_at": "2026-12-08T17:08:45.446313+09:00",
-            "content_hash": "d26f0f86f52e6a53386935404e399efb186afcba01be36c42cdcdd33deaf926a",
-            "source_type": "OFFICIAL_COMMUNITY"
-          }
-        ]
-      },
-      {
-        "title": "신규 픽업 사도 '리코타' 및 '머피' 픽업 모집 안내(12/10~12/17)",
-        "category": "BM",
-        "bm_types": [
-          "GACHA"
-        ],
-        "facts": [
-          {
-            "text": "공식 커뮤니티에 신규 사도 '머피' 픽업과 함께 '리코타' 픽업 모집을 12/10 정기점검 이후부터 12/17 10:59까지 진행한다고 공지했다.",
-            "evidence_ids": [
-              "70690f2ab93efb4a1b8488fd65dbafdd6d5caadceeeac9655f484f9549a2ada1"
-            ]
-          },
-          {
-            "text": "픽업 기간 중 픽업 대상인 '리코타'의 출현 확률이 상향된다고 공식 안내했다.",
-            "evidence_ids": [
-              "70690f2ab93efb4a1b8488fd65dbafdd6d5caadceeeac9655f484f9549a2ada1"
-            ]
-          }
-        ],
-        "claims": [],
-        "interpretation": [
-          {
-            "text": "공식문은 픽업 기간과 확률 상향을 명시해 이벤트성 가챠 운용임을 분명히 하고 있다.",
-            "evidence_ids": [
-              "70690f2ab93efb4a1b8488fd65dbafdd6d5caadceeeac9655f484f9549a2ada1"
-            ]
-          },
-          {
-            "text": "공지에 테스트 환경 이미지를 사용했다는 안내가 있어 일부 연출이나 모션이 실제와 다를 수 있음을 표기했다.",
-            "evidence_ids": [
-              "70690f2ab93efb4a1b8488fd65dbafdd6d5caadceeeac9655f484f9549a2ada1"
-            ]
-          }
-        ],
-        "conflicts": [],
-        "unknowns": [],
-        "evidence": [
-          {
-            "evidence_id": "70690f2ab93efb4a1b8488fd65dbafdd6d5caadceeeac9655f484f9549a2ada1",
-            "classification": "OFFICIAL_FACT",
-            "url": "https://cafe.naver.com/f-e/cafes/30131231/articles/226181?boardtype=L&menuid=14&referrerAllArticles=false",
-            "published_at": "2026-12-08T17:00:38.847000+09:00",
-            "collected_at": "2026-12-08T17:08:45.446313+09:00",
-            "content_hash": "293d51f128a8a51f55fb1d68e5b8cab6183ebcfa0fa8a03e6c9e8e19010ae00b",
+            "url": "https://game.naver.com/lounge/nikke/board/detail/8560983",
+            "published_at": "2026-12-08T19:01:06+09:00",
+            "collected_at": "2026-12-09T16:37:49.869449+09:00",
+            "content_hash": "c041b99e4d5fbecb97afb19e60af713c4a8d8303225f77ee6d7f4ac1466a0009",
             "source_type": "OFFICIAL_COMMUNITY"
           }
         ]
