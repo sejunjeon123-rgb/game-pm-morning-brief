@@ -3517,7 +3517,7 @@
       "title": "[주말특집] AGF 2026 '에피드게임즈의공식입장이아닙니다' 현장 스케치",
       "content_hash": "62aeb33d07cee09ebc90db60d20342ca1e6e4c804a9fc1020769d16abb4c87e1",
       "first_seen_at": "2026-12-20T10:51:18.030777+09:00",
-      "last_seen_at": "2026-12-23T12:16:55.770707+09:00",
+      "last_seen_at": "2026-12-25T12:01:55.338181+09:00",
       "published_at": "2026-12-19T14:01:08+09:00"
     },
     "https://www.youtube.com/watch?v=-9Mzi9pZWrI": {
@@ -3557,7 +3557,7 @@
       "title": "[신규사복] 신규 사복 업데이트 안내 PV - 고요한 밤, 비장한 소탕!",
       "content_hash": "b439723627fde05d5c45b8415e941fae0d320b92bcacdc1ed1078c1dbf1c8c45",
       "first_seen_at": "2026-12-23T12:16:55.770707+09:00",
-      "last_seen_at": "2026-12-23T12:16:55.770707+09:00",
+      "last_seen_at": "2026-12-25T12:01:55.338181+09:00",
       "published_at": "2026-12-22T17:02:14+09:00"
     },
     "https://www.youtube.com/watch?v=f7d8ek4jBjA": {
@@ -3567,6 +3567,14 @@
       "first_seen_at": "2026-12-24T12:11:56.533423+09:00",
       "last_seen_at": "2026-12-24T12:11:56.533423+09:00",
       "published_at": "2026-12-23T15:32:55+09:00"
+    },
+    "https://www.youtube.com/watch?v=cHPcKGAWZBE": {
+      "game_id": "trickcal-revive",
+      "title": "[업데이트] 12월 24일(목) 신규 업데이트 내역 안내",
+      "content_hash": "99c2478915e03af35a3b37789e3cdb06789d15ec2b08bcddaa47b8a1670dd39a",
+      "first_seen_at": "2026-12-25T12:01:55.338181+09:00",
+      "last_seen_at": "2026-12-25T12:01:55.338181+09:00",
+      "published_at": "2026-12-24T13:01:32+09:00"
     }
   }
 }
