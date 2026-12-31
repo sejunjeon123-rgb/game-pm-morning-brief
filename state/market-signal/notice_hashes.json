@@ -29,7 +29,7 @@
       "title": "12/30(수) 업데이트 상세 내역 안내",
       "content_hash": "e9661d1c4785786cedb822e3f9e96a668fdcaff99f0da4cdac42ae456bb3ca08",
       "first_seen_at": "2026-08-30T16:17:21.854834+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-30T00:00:00+09:00",
       "modified_at": "2026-12-30T12:27:42.708746+09:00",
       "previous_content_hash": "a226a822df5a4a0879577d2dad097cec904185446fb6659d1346a14c5655317c"
@@ -7771,7 +7771,7 @@
       "title": "Google x KT/LG U+ 결제 프로모션 안내",
       "content_hash": "ffa1fa9ac82459f4a108681b7abb6f27e86fc9cf2ca97fd5cb6a11c35cb4cf94",
       "first_seen_at": "2026-12-25T12:01:15.171910+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-24T14:23:55.947000+09:00"
     },
     "https://forum.netmarble.com/sena_rebirth/view/20/2794": {
@@ -7779,7 +7779,7 @@
       "title": "12월 24일(목) 데이터 패치 안내",
       "content_hash": "134575016fac558b3f5306c399af0ae97dfa6c26d6b6bef86c99175815ea5b65",
       "first_seen_at": "2026-12-25T12:01:15.171910+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-24T12:55:55.615000+09:00"
     },
     "https://page.onstove.com/epicseven/kr/view/14692290": {
@@ -7787,7 +7787,7 @@
       "title": "🎄오르비스 속 크리스마스 파티🎄 계승자님의 선택은?",
       "content_hash": "340c3c4dfd2ca5502284605377088fa8084d347c3ae96eeda1a1b2dcf4acdcba",
       "first_seen_at": "2026-12-25T12:01:15.171910+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-24T19:00:02.657000+09:00"
     },
     "https://game.naver.com/lounge/nikke/board/detail/8625843": {
@@ -7803,7 +7803,7 @@
       "title": "12/25(금) 불량이용자 제재 안내",
       "content_hash": "365f97eba9cab277854c0c5fc40f7a20b37205d2f12c432c95a24e8883519119",
       "first_seen_at": "2026-12-26T11:55:32.652681+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-25T18:00:01.758000+09:00"
     },
     "https://game.naver.com/lounge/nikke/board/detail/8628678": {
@@ -7874,10 +7874,10 @@
     },
     "https://game.naver.com/lounge/nikke/board/detail/8635323": {
       "game_id": "nikke",
-      "title": "[점검&업데이트] 12월 31일(목) 업데이트 소식 사전 안내",
+      "title": "[점검 중][점검&업데이트] 12월 31일(목) 업데이트 소식 사전 안내",
       "content_hash": "bb0df5881407cca1d80306b4a28a327b76c5de0019ccf47d52dc3fc40e86aaee",
       "first_seen_at": "2026-12-29T13:37:03.340816+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-28T17:02:10+09:00"
     },
     "https://game.naver.com/lounge/nikke/board/detail/8632673": {
@@ -7885,7 +7885,7 @@
       "title": "새해 기념 특별 방송 교환 코드 안내​",
       "content_hash": "2b5c54a9f5dd16696b820c11afd4a97c49b5a7ab42227485611fd4bc8770cf40",
       "first_seen_at": "2026-12-29T13:37:03.340816+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-27T20:01:27+09:00"
     },
     "https://game.naver.com/lounge/nikke/board/detail/8632622": {
@@ -7893,7 +7893,7 @@
       "title": "콜라보 예고｜새로운 콜라보 퀘스트가 찾아옵니다!",
       "content_hash": "df9de1bafa9451d320a58834743a074e3748eef9fc510e4e4992f7f14761756e",
       "first_seen_at": "2026-12-29T13:37:03.340816+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-27T19:40:14+09:00"
     },
     "https://game.naver.com/lounge/nikke/board/detail/8632578": {
@@ -7901,7 +7901,7 @@
       "title": "새해 업데이트 버전 보상 미리보기​",
       "content_hash": "9763b0fae43d7852cff5469e1d3d8f5d9197905c2f81d9de547395cbb9c827cc",
       "first_seen_at": "2026-12-29T13:37:03.340816+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-27T19:29:43+09:00"
     },
     "https://game.naver.com/lounge/nikke/board/detail/8632564": {
@@ -7939,17 +7939,19 @@
     "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=671337&pageNo=1": {
       "game_id": "black-desert-mobile",
       "title": "전체공지",
-      "content_hash": "2829b50c3ac17dd04adb852f065b9cdbbae758f242a7c86829ebc87189144a08",
+      "content_hash": "82471096911c61b450bc6acbcfd4b3b4608e67a3fd4669d0f7d835c854bd42a2",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "published_at": "2026-12-30T00:00:00+09:00"
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-30T00:00:00+09:00",
+      "modified_at": "2026-12-31T12:39:28.601814+09:00",
+      "previous_content_hash": "2829b50c3ac17dd04adb852f065b9cdbbae758f242a7c86829ebc87189144a08"
     },
     "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=671231&pageNo=1": {
       "game_id": "black-desert-mobile",
       "title": "전체공지",
       "content_hash": "9660d13528bfff2d90c1bac30af1f386ba8006673593e879ab0d22ae18673165",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-29T00:00:00+09:00"
     },
     "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=667985&pageNo=1": {
@@ -7957,7 +7959,7 @@
       "title": "전체공지",
       "content_hash": "12cef87dc1963ecbbd8de9d2358100284fca3307bec80c9b4ff7cd51138d70ce",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-29T00:00:00+09:00"
     },
     "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=671230&pageNo=1": {
@@ -7965,7 +7967,7 @@
       "title": "[안내] 12월 30일(수) 임시 점검 안내 (점검 완료)",
       "content_hash": "4de5e7dafeb2b1167c2c88d0a026525b9f7060a6fac7418054d14b7cc98d2fd4",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-29T00:00:00+09:00"
     },
     "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=671209&pageNo=1": {
@@ -7973,7 +7975,7 @@
       "title": "[점검] 12월 29일(화) 매치 서버 점검 안내 (점검 완료)",
       "content_hash": "26565d8fab0f89784ac13a7f09ee32caa08f205345084e2ba36b9b7a4d0a0ffb",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-29T00:00:00+09:00"
     },
     "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=671165&pageNo=1": {
@@ -7981,7 +7983,7 @@
       "title": "[점검] 12월 29일(화) 업데이트 점검 안내(15:30, 점검 완료)",
       "content_hash": "254bd604e6267357a2b9174c4ad775eca17c990f30d369f4b822f597ed1bd78f",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-29T00:00:00+09:00"
     },
     "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=671131&pageNo=1": {
@@ -7989,7 +7991,7 @@
       "title": "전체공지",
       "content_hash": "b597fb117eea1bb1d8bfc9a13d971826ee086b4cdb49aee435fd4d3e1c35ea4e",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-28T00:00:00+09:00"
     },
     "https://lineagem.plaync.com/board/notice/view?articleId=6b340a381252642c842defcd": {
@@ -8034,26 +8036,30 @@
     },
     "https://page.onstove.com/epicseven/kr/view/14699402": {
       "game_id": "epic-seven",
-      "title": "12/30(수) 업데이트 점검 안내",
-      "content_hash": "5dcf2ad6ee4145cc695ffe56b6b3a8785e54a9a7cbebe5596fe6406069f48a4d",
+      "title": "12/30(수) 업데이트 점검 안내 (완료)",
+      "content_hash": "519cb17643854f50df4681a03ca2b6ba1bb5379f8e6b49d84cca2812b77f28ee",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "published_at": "2026-12-29T19:30:04.389000+09:00"
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-29T19:30:04.389000+09:00",
+      "modified_at": "2026-12-31T12:39:28.601814+09:00",
+      "previous_content_hash": "5dcf2ad6ee4145cc695ffe56b6b3a8785e54a9a7cbebe5596fe6406069f48a4d"
     },
     "https://page.onstove.com/epicseven/kr/view/14699468": {
       "game_id": "epic-seven",
-      "title": "12월 5주차 8.8버전 2차 업데이트 안내",
-      "content_hash": "6b34978e502826735b4940ca1f6040cc5e91ee7c1ff844d90e4edab70feeb750",
+      "title": "12월 5주차 8.8버전 2차 업데이트 안내 (12/30 18:11 추가)",
+      "content_hash": "426f3c32d6ff2b754779d5f3da79bfdf04ab8bb2a2c91cd98e7c1649f0447d5a",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "published_at": "2026-12-29T19:30:02.240000+09:00"
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-29T19:30:02.240000+09:00",
+      "modified_at": "2026-12-31T12:39:28.601814+09:00",
+      "previous_content_hash": "6b34978e502826735b4940ca1f6040cc5e91ee7c1ff844d90e4edab70feeb750"
     },
     "https://page.onstove.com/epicseven/kr/view/14699455": {
       "game_id": "epic-seven",
       "title": "12월 5주차 통합 이벤트 안내",
       "content_hash": "db19b058bb6487ff226fe5ac670c572067c9cc6067db19ae3c2540dc81675fba",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-29T19:30:01.753000+09:00"
     },
     "https://game.naver.com/lounge/nikke/board/detail/8640979": {
@@ -8061,7 +8067,7 @@
       "title": "신년 스페셜 재모집 & 한정 코스튬 재등장 이벤트",
       "content_hash": "65205736caa5d62e68f474a3eea693eb5897e9a5bef15764fbf794dcbebaa4d6",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-30T11:00:05+09:00"
     },
     "https://game.naver.com/lounge/nikke/board/detail/8638591": {
@@ -8069,7 +8075,7 @@
       "title": "한국에서 만나는 < 도로시 : 갓데스 스테인드글라스 옥외광고> 안내",
       "content_hash": "e68ee32da2f04f941951b23eb5aa62c7bcfceb3deb3eb283091806a726304817",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-29T17:00:28+09:00"
     },
     "https://cafe.naver.com/f-e/cafes/30131231/articles/228071?boardtype=L&menuid=14&referrerAllArticles=false": {
@@ -8077,7 +8083,7 @@
       "title": "1월 출석 이벤트 진행 예정 안내(~2월 1일)",
       "content_hash": "2e8af89b4e49a6f23aaab37a8fc515bf0ec3af98067dfd1697a77150771a00c3",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-29T17:08:06.493000+09:00"
     },
     "https://cafe.naver.com/f-e/cafes/30131231/articles/228070?boardtype=L&menuid=14&referrerAllArticles=false": {
@@ -8085,7 +8091,7 @@
       "title": "신비한 눈사람 대축제 이벤트 진행 예정 안내(~1월 28일)",
       "content_hash": "0f31d0e4e9d8e200e0d507eda4ca520fc556d56dac558c33e7a5a6df0d6480ff",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-29T17:07:49.643000+09:00"
     },
     "https://cafe.naver.com/f-e/cafes/30131231/articles/228068?boardtype=L&menuid=14&referrerAllArticles=false": {
@@ -8093,7 +8099,7 @@
       "title": "엘다인 사도 출시 기념 슈뢰딩거의 토끼 이벤트 진행 예정 안내(~1월 28일)",
       "content_hash": "376f1bc3d6d12b00db14a0748ab708c562f2e8af5c0afacde79ca9631509f0df",
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
-      "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
       "published_at": "2026-12-29T17:07:37.803000+09:00"
     },
     "https://cafe.naver.com/f-e/cafes/30131231/articles/228067?boardtype=L&menuid=14&referrerAllArticles=false": {
@@ -8135,6 +8141,78 @@
       "first_seen_at": "2026-12-30T12:27:42.708746+09:00",
       "last_seen_at": "2026-12-30T12:27:42.708746+09:00",
       "published_at": "2026-12-29T17:06:38.833000+09:00"
+    },
+    "https://forum.blackdesertm.com/Board/Detail?boardNo=6&contentNo=671374&pageNo=1": {
+      "game_id": "black-desert-mobile",
+      "title": "[안내] 하이퍼 부스트 월드 일부 제작식 삭제 및 상품 관련 안내",
+      "content_hash": "01180afbf9f71f9fc90e4166572eea7f79a74499af6836d368e17fcb79c30b4d",
+      "first_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-30T00:00:00+09:00"
+    },
+    "https://forum.netmarble.com/sena_rebirth/view/15/2775": {
+      "game_id": "seven-knights-rebirth",
+      "title": "전설 코스튬 위시 소환/위시 선택 영웅 픽업 소환 이벤트 안내",
+      "content_hash": "7b58904ab8c65b43a92a96a9252e05b2f3ff3a20fc7678059f36c0f2754ec240",
+      "first_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-31T09:00:13.220000+09:00"
+    },
+    "https://game.naver.com/lounge/nikke/board/detail/8642853": {
+      "game_id": "nikke",
+      "title": "신규 콘텐츠 안내 「레이드 러시」",
+      "content_hash": "2e8eaaae123a195897ae2074f43089f711b859d17d8159a872a96d07093c4c36",
+      "first_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-30T20:00:27+09:00"
+    },
+    "https://game.naver.com/lounge/nikke/board/detail/8641775": {
+      "game_id": "nikke",
+      "title": "「FAIRY TALE’S END」 업데이트 및 개선 사항 안내",
+      "content_hash": "32375a5f239148a300f4ba5cfe88be2b7be59f496fb9211885c8d9359acba7a5",
+      "first_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-30T15:00:26+09:00"
+    },
+    "https://cafe.naver.com/f-e/cafes/30131231/articles/228167?boardtype=L&menuid=67&referrerAllArticles=false": {
+      "game_id": "trickcal-revive",
+      "title": "주말 콘텐츠「Tasty Table Time」 정규 시즌 오픈 안내",
+      "content_hash": "adc4fe629d2f086e727407438e7363b71e1225a932f56de14ea476de0d07634c",
+      "first_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-30T17:01:57.687000+09:00"
+    },
+    "https://cafe.naver.com/f-e/cafes/30131231/articles/228166?boardtype=L&menuid=67&referrerAllArticles=false": {
+      "game_id": "trickcal-revive",
+      "title": "12월 31일(목) 업데이트 예정 내역 안내",
+      "content_hash": "fadccaf99db74ca633cce47108aa50ee14b9eebaece7210f6dcb2f170507c0cf",
+      "first_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-30T17:01:40.983000+09:00"
+    },
+    "https://cafe.naver.com/f-e/cafes/30131231/articles/228165?boardtype=L&menuid=66&referrerAllArticles=false": {
+      "game_id": "trickcal-revive",
+      "title": "12월 31일(목) 정기점검 예정 안내",
+      "content_hash": "57ef62914bd0d14cfb47d47c44cf3f24ada4091baaf386f29f9a56c6d30c762c",
+      "first_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-30T17:01:20.313000+09:00"
+    },
+    "https://cafe.naver.com/f-e/cafes/30131231/articles/228156?boardtype=L&menuid=14&referrerAllArticles=false": {
+      "game_id": "trickcal-revive",
+      "title": "아이시움 라운지 아르엘맞이 특별 이벤트 진행 예정 안내(~1월 28일)",
+      "content_hash": "cd033ed122220c70df56c1b1d6912234895edf5dcf7a13238a47f840d72f0150",
+      "first_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-30T15:11:46.847000+09:00"
+    },
+    "https://cafe.naver.com/f-e/cafes/30131231/articles/228155?boardtype=L&menuid=14&referrerAllArticles=false": {
+      "game_id": "trickcal-revive",
+      "title": "구글 플레이 포인트 x8 부스트 이벤트 안내",
+      "content_hash": "cd2fb5e306cb772f746b04874eaec2ebd4b0d416473b844081bd22f4611e8a77",
+      "first_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "last_seen_at": "2026-12-31T12:39:28.601814+09:00",
+      "published_at": "2026-12-30T15:11:32.110000+09:00"
     }
   }
 }
